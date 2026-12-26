@@ -7,23 +7,24 @@ import urllib.request
 MAX_AGE_DAYS = 3
 PER_SECTION = 30
 
+# روابط الشرق الأوسط مكتوبة بالضبط مثل صفحة الخلاصات عندهم: aawsat.com/rss-feed
 GENERAL_FEEDS = [
-    ("الشرق الأوسط", "https://aawsat.com/feed/news"),
-    ("العربية", "https://www.alarabiya.net/feed/rss2/ar.xml"),
+    ("الشرق الأوسط", "http://aawsat.com/feed/news"),
+    ("الشرق الأوسط - العالم العربي", "http://aawsat.com/feed/arab-world"),
+    ("الشرق الأوسط - الخليج", "http://aawsat.com/feed/gulf"),
 ]
 
 YEMEN_FEEDS = [
     ("يمن مونيتور", "https://www.yemenmonitor.com/feed"),
-    ("الشرق الأوسط", "https://aawsat.com/feed/arab-world"),
+    ("الشرق الأوسط - العالم العربي", "http://aawsat.com/feed/arab-world"),
 ]
 
 SPORT_FEEDS = [
-    ("الشرق الأوسط", "https://aawsat.com/feed/sport"),
-    ("العربية", "https://www.alarabiya.net/feed/rss2/ar/sport.xml"),
+    ("الشرق الأوسط - رياضة", "http://aawsat.com/feed/sport"),
 ]
 
 SAUDI_WORDS = ["الهلال", "النصر", "الأهلي", "الاتحاد", "الشباب", "الأخضر", "روشن", "السعودي", "السعودية", "الفتح", "الاتفاق", "التعاون", "الأخدود", "الفيحاء", "الرياض", "الخليج"]
-WORLD_WORDS = ["دوري أبطال أوروبا", "الدوري الإنجليزي", "الليغا", "كأس العالم", "ريال مدريد", "برشلونة", "ليفربول", "مانشستر", "رونالدو", "ميسي", "صلاح"]
+WORLD_WORDS = ["دوري أبطال أوروبا", "الدوري الإنجليزي", "الليغا", "كأس العالم", "ريال مدريد", "برشلونة", "ليفربول", "مانشستر", "رونالدو", "ميسي", "صلاح", "مان سيتي", "آرسنال", "بايرن"]
 YEMEN_WORDS = ["اليمن", "يمني", "اليمنية", "الحوثي", "الحوثيين", "تعز", "صنعاء", "عدن", "الحديدة", "مأرب"]
 
 NOW = datetime.datetime.now(datetime.timezone.utc)
@@ -57,7 +58,7 @@ def read_feed(name, url):
                 items.append({"title": title, "link": link, "source": name, "date": date})
         print("تم:", name, len(items))
     except Exception as e:
-        print("فشل:", name, e)
+        print("فشل:", name, url, e)
     return items
 
 def read_all(feeds):
