@@ -1,9 +1,12 @@
 import json
 import datetime
+import email.utils
 import xml.etree.ElementTree as ET
 import urllib.request
 
-# روابط الخلاصات. لو توقف مصدر، يتجاهله السكربت ويكمل بالباقي.
+MAX_AGE_DAYS = 3
+PER_SECTION = 30
+
 GENERAL_FEEDS = [
     ("الشرق الأوسط", "https://aawsat.com/feed/news"),
     ("العربية", "https://www.alarabiya.net/feed/rss2/ar.xml"),
@@ -23,6 +26,23 @@ SAUDI_WORDS = ["الهلال", "النصر", "الأهلي", "الاتحاد", "
 WORLD_WORDS = ["دوري أبطال أوروبا", "الدوري الإنجليزي", "الليغا", "كأس العالم", "ريال مدريد", "برشلونة", "ليفربول", "مانشستر", "رونالدو", "ميسي", "صلاح"]
 YEMEN_WORDS = ["اليمن", "يمني", "اليمنية", "الحوثي", "الحوثيين", "تعز", "صنعاء", "عدن", "الحديدة", "مأرب"]
 
+NOW = datetime.datetime.now(datetime.timezone.utc)
+
+def parse_date(text):
+    if not text:
+        return None
+    try:
+        d = email.utils.parsedate_to_datetime(text.strip())
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=datetime.timezone.utc)
+        return d
+    except Exception:
+        pass
+    try:
+        return datetime.datetime.fromisoformat(text.strip().replace("Z", "+00:00"))
+    except Exception:
+        return None
+
 def read_feed(name, url):
     items = []
     try:
@@ -32,8 +52,9 @@ def read_feed(name, url):
         for it in root.iter("item"):
             title = (it.findtext("title") or "").strip()
             link = (it.findtext("link") or "").strip()
+            date = parse_date(it.findtext("pubDate"))
             if title and link:
-                items.append({"title": title, "link": link, "source": name})
+                items.append({"title": title, "link": link, "source": name, "date": date})
         print("تم:", name, len(items))
     except Exception as e:
         print("فشل:", name, e)
@@ -56,24 +77,21 @@ def dedupe(items):
             out.append(i)
     return out
 
-def mix(items, limit):
-    # يوزع النتائج بين المصادر حتى ما يطغى مصدر واحد
-    by_source = {}
-    for i in items:
-        by_source.setdefault(i["source"], []).append(i)
-    out = []
-    while len(out) < limit and any(by_source.values()):
-        for s in list(by_source):
-            if by_source[s] and len(out) < limit:
-                out.append(by_source[s].pop(0))
-    return out
+def fresh_sorted(items, limit):
+    limit_date = NOW - datetime.timedelta(days=MAX_AGE_DAYS)
+    recent = [i for i in items if i["date"] is None or i["date"] >= limit_date]
+    min_date = datetime.datetime.min.replace(tzinfo=datetime.timezone.utc)
+    recent.sort(key=lambda i: i["date"] or min_date, reverse=True)
+    return recent[:limit]
+
+def clean(items):
+    return [{"title": i["title"], "link": i["link"], "source": i["source"]} for i in items]
 
 sections = []
 
 general = dedupe(read_all(GENERAL_FEEDS))
-sections.append({"title": "أبرز الأخبار", "items": mix(general, 10)})
+sections.append({"title": "أبرز الأخبار", "items": clean(fresh_sorted(general, PER_SECTION))})
 
-# اليمن: يمن مونيتور كله يمني، والشرق الأوسط نفلتره بالكلمات
 yemen = []
 for name, url in YEMEN_FEEDS:
     got = read_feed(name, url)
@@ -81,18 +99,18 @@ for name, url in YEMEN_FEEDS:
         got = [i for i in got if contains_any(i["title"], YEMEN_WORDS)]
     yemen += got
 yemen += [i for i in general if contains_any(i["title"], YEMEN_WORDS)]
-sections.append({"title": "اليمن", "items": mix(dedupe(yemen), 10)})
+sections.append({"title": "اليمن", "items": clean(fresh_sorted(dedupe(yemen), PER_SECTION))})
 
 sport = dedupe(read_all(SPORT_FEEDS))
 saudi = [i for i in sport if contains_any(i["title"], SAUDI_WORDS)]
 world = [i for i in sport if contains_any(i["title"], WORLD_WORDS) and i not in saudi]
-sections.append({"title": "الرياضة السعودية", "items": mix(saudi, 10)})
-sections.append({"title": "رياضة عالمية مهمة", "items": mix(world, 5)})
+sections.append({"title": "الرياضة السعودية", "items": clean(fresh_sorted(saudi, PER_SECTION))})
+sections.append({"title": "رياضة عالمية مهمة", "items": clean(fresh_sorted(world, 15))})
 
 riyadh = datetime.timezone(datetime.timedelta(hours=3))
-now = datetime.datetime.now(riyadh).strftime("%Y-%m-%d %H:%M")
+now_txt = datetime.datetime.now(riyadh).strftime("%Y-%m-%d %H:%M")
 
 with open("news.json", "w", encoding="utf-8") as f:
-    json.dump({"updated": now, "sections": sections}, f, ensure_ascii=False, indent=2)
+    json.dump({"updated": now_txt, "sections": sections}, f, ensure_ascii=False, indent=2)
 
-print("تم التحديث", now)
+print("تم التحديث", now_txt)
