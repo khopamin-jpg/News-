@@ -3,26 +3,25 @@ import datetime
 import xml.etree.ElementTree as ET
 import urllib.request
 
-# ملاحظة: روابط الخلاصات قد تتغير. لو توقف مصدر، استبدله برابط آر إس إس صالح.
-FEEDS = {
-    "أخبار عامة": [
-        ("الجزيرة", "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"),
-        ("العربية", "https://www.alarabiya.net/feed/rss2/ar.xml"),
-    ],
-    "الرياضة السعودية": [
-        ("العربية - رياضة", "https://www.alarabiya.net/feed/rss2/ar/sport.xml"),
-        ("الجزيرة - رياضة", "https://www.aljazeera.net/aljazeerarss/5b63a7d4-6b0e-4d0e-9d6b-9f5f3a1c4e55/4e0e3c3a-3a63-4a8e-8f3a-1d0f0e4b9a77"),
-    ],
-    "اليمن": [
-        ("العربية", "https://www.alarabiya.net/feed/rss2/ar.xml"),
-        ("الجزيرة", "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"),
-    ],
-}
+# روابط الخلاصات. لو توقف مصدر، يتجاهله السكربت ويكمل بالباقي.
+GENERAL_FEEDS = [
+    ("الشرق الأوسط", "https://aawsat.com/feed/news"),
+    ("العربية", "https://www.alarabiya.net/feed/rss2/ar.xml"),
+]
 
-# كلمات تفلتر الأقسام
-SAUDI_WORDS = ["الهلال", "النصر", "الأهلي", "الاتحاد", "الشباب", "الأخضر", "دوري روشن", "السعودي", "السعودية", "الدوري السعودي", "الفتح", "الاتفاق", "التعاون"]
-WORLD_WORDS = ["دوري أبطال أوروبا", "الدوري الإنجليزي", "الليغا", "كأس العالم", "ريال مدريد", "برشلونة", "ليفربول", "مانشستر", "رونالدو", "ميسي"]
-YEMEN_WORDS = ["اليمن", "يمني", "الحوثي", "الحوثيين", "تعز", "صنعاء", "عدن", "الحديدة", "مأرب"]
+YEMEN_FEEDS = [
+    ("يمن مونيتور", "https://www.yemenmonitor.com/feed"),
+    ("الشرق الأوسط", "https://aawsat.com/feed/arab-world"),
+]
+
+SPORT_FEEDS = [
+    ("الشرق الأوسط", "https://aawsat.com/feed/sport"),
+    ("العربية", "https://www.alarabiya.net/feed/rss2/ar/sport.xml"),
+]
+
+SAUDI_WORDS = ["الهلال", "النصر", "الأهلي", "الاتحاد", "الشباب", "الأخضر", "روشن", "السعودي", "السعودية", "الفتح", "الاتفاق", "التعاون", "الأخدود", "الفيحاء", "الرياض", "الخليج"]
+WORLD_WORDS = ["دوري أبطال أوروبا", "الدوري الإنجليزي", "الليغا", "كأس العالم", "ريال مدريد", "برشلونة", "ليفربول", "مانشستر", "رونالدو", "ميسي", "صلاح"]
+YEMEN_WORDS = ["اليمن", "يمني", "اليمنية", "الحوثي", "الحوثيين", "تعز", "صنعاء", "عدن", "الحديدة", "مأرب"]
 
 def read_feed(name, url):
     items = []
@@ -35,9 +34,16 @@ def read_feed(name, url):
             link = (it.findtext("link") or "").strip()
             if title and link:
                 items.append({"title": title, "link": link, "source": name})
+        print("تم:", name, len(items))
     except Exception as e:
         print("فشل:", name, e)
     return items
+
+def read_all(feeds):
+    out = []
+    for name, url in feeds:
+        out += read_feed(name, url)
+    return out
 
 def contains_any(text, words):
     return any(w in text for w in words)
@@ -50,29 +56,38 @@ def dedupe(items):
             out.append(i)
     return out
 
+def mix(items, limit):
+    # يوزع النتائج بين المصادر حتى ما يطغى مصدر واحد
+    by_source = {}
+    for i in items:
+        by_source.setdefault(i["source"], []).append(i)
+    out = []
+    while len(out) < limit and any(by_source.values()):
+        for s in list(by_source):
+            if by_source[s] and len(out) < limit:
+                out.append(by_source[s].pop(0))
+    return out
+
 sections = []
 
-# أخبار عامة
-general = []
-for name, url in FEEDS["أخبار عامة"]:
-    general += read_feed(name, url)
-sections.append({"title": "أبرز الأخبار", "items": dedupe(general)[:10]})
+general = dedupe(read_all(GENERAL_FEEDS))
+sections.append({"title": "أبرز الأخبار", "items": mix(general, 10)})
 
-# اليمن
+# اليمن: يمن مونيتور كله يمني، والشرق الأوسط نفلتره بالكلمات
 yemen = []
-for name, url in FEEDS["اليمن"]:
-    yemen += [i for i in read_feed(name, url) if contains_any(i["title"], YEMEN_WORDS)]
-sections.append({"title": "اليمن", "items": dedupe(yemen)[:8]})
+for name, url in YEMEN_FEEDS:
+    got = read_feed(name, url)
+    if name != "يمن مونيتور":
+        got = [i for i in got if contains_any(i["title"], YEMEN_WORDS)]
+    yemen += got
+yemen += [i for i in general if contains_any(i["title"], YEMEN_WORDS)]
+sections.append({"title": "اليمن", "items": mix(dedupe(yemen), 10)})
 
-# الرياضة
-sport = []
-for name, url in FEEDS["الرياضة السعودية"]:
-    sport += read_feed(name, url)
-sport = dedupe(sport)
+sport = dedupe(read_all(SPORT_FEEDS))
 saudi = [i for i in sport if contains_any(i["title"], SAUDI_WORDS)]
 world = [i for i in sport if contains_any(i["title"], WORLD_WORDS) and i not in saudi]
-sections.append({"title": "الرياضة السعودية", "items": saudi[:10]})
-sections.append({"title": "رياضة عالمية مهمة", "items": world[:5]})
+sections.append({"title": "الرياضة السعودية", "items": mix(saudi, 10)})
+sections.append({"title": "رياضة عالمية مهمة", "items": mix(world, 5)})
 
 riyadh = datetime.timezone(datetime.timedelta(hours=3))
 now = datetime.datetime.now(riyadh).strftime("%Y-%m-%d %H:%M")
