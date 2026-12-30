@@ -1,9 +1,69 @@
 {
-  "updated": "2026-12-29 07:55",
+  "updated": "2026-12-30 06:44",
   "sections": [
     {
       "title": "أبرز الأخبار",
       "items": [
+        {
+          "title": "الدفاع المدني السعودي يعلن زوال الخطر عن منطقة جازان بعد إطلاق الإنذار المبكر",
+          "link": "https://aawsat.com/node/5358331",
+          "source": "الشرق الأوسط - الخليج"
+        },
+        {
+          "title": "التحالف يدمر ورشاً للصواريخ والمسيّرات ومعامل كيميائية للحوثيين",
+          "link": "https://aawsat.com/node/5358268",
+          "source": "الشرق الأوسط - الخليج"
+        },
+        {
+          "title": "السعودية وقطر تبحثان جهود خفض التوتر الإقليمي",
+          "link": "https://aawsat.com/node/5358264",
+          "source": "الشرق الأوسط - الخليج"
+        },
+        {
+          "title": "السعودية تؤكد رفضها أي محاولات لتقسيم السودان",
+          "link": "https://aawsat.com/node/5358262",
+          "source": "الشرق الأوسط - الخليج"
+        },
+        {
+          "title": "الصومال يناشد أميركا إعادة النظر في خطة حظر تحويل الأموال",
+          "link": "https://aawsat.com/node/5358211",
+          "source": "الشرق الأوسط - العالم العربي"
+        },
+        {
+          "title": "خادم الحرمين الشريفين يتلقى رسالة من رئيس الصين",
+          "link": "https://aawsat.com/node/5358209",
+          "source": "الشرق الأوسط - الخليج"
+        },
+        {
+          "title": "مجلس الدفاع اليمني يشدد على أولوية كسر الحصار عن تعز",
+          "link": "https://aawsat.com/node/5358184",
+          "source": "الشرق الأوسط - العالم العربي"
+        },
+        {
+          "title": "الجامعة العربية تطلق مبادرة لوقف إطلاق النار في المنطقة خلال رمضان",
+          "link": "https://aawsat.com/node/5358168",
+          "source": "الشرق الأوسط - العالم العربي"
+        },
+        {
+          "title": "إفشال هجمات حوثية على الجبهة الشرقية من مدينة تعز",
+          "link": "https://aawsat.com/node/5358110",
+          "source": "الشرق الأوسط - العالم العربي"
+        },
+        {
+          "title": "كيف حوّل الحوثيون التعليم مساراً لتجنيد الأطفال",
+          "link": "https://aawsat.com/node/5358109",
+          "source": "الشرق الأوسط - العالم العربي"
+        },
+        {
+          "title": "العراق: السجن المؤبد بحق 15 أجنبياً بتهمة الانتماء إلى «داعش»",
+          "link": "https://aawsat.com/node/5358107",
+          "source": "الشرق الأوسط - العالم العربي"
+        },
+        {
+          "title": "السعودية تؤكد مواصلة الدفاع بكل حزم عن أمنها ومواطنيها والمقيمين على أرضها",
+          "link": "https://aawsat.com/node/5358071",
+          "source": "الشرق الأوسط - الخليج"
+        },
         {
           "title": "وزير الخارجية السعودي يناقش الأحداث الإقليمية مع نظيريه السوري والتركي",
           "link": "https://aawsat.com/node/5357911",
@@ -93,66 +153,6 @@
           "title": "عُمان: الانتخابات البلدية تتجاوز تحديات تقنية وسط ازدياد الإقبال",
           "link": "https://aawsat.com/node/5357370",
           "source": "الشرق الأوسط - الخليج"
-        },
-        {
-          "title": "الوجود الحوثي في ريف تعز وشمال لحج يواجه برفض شعبي",
-          "link": "https://aawsat.com/node/5357361",
-          "source": "الشرق الأوسط - العالم العربي"
-        },
-        {
-          "title": "الحوثيون ينكِّلون بسكان «مشرعة وحدنان» جنوب تعز",
-          "link": "https://aawsat.com/node/5357354",
-          "source": "الشرق الأوسط - العالم العربي"
-        },
-        {
-          "title": "التحالف: اعتداء حوثي على محول كهربائي في جدة... واعتراض مسيّرتين غرب السعودية",
-          "link": "https://aawsat.com/node/5357283",
-          "source": "الشرق الأوسط - الخليج"
-        },
-        {
-          "title": "«التحالف» يضرب ناقلات تهريب حوثية",
-          "link": "https://aawsat.com/node/5357255",
-          "source": "الشرق الأوسط - العالم العربي"
-        },
-        {
-          "title": "البحرين: ناصر بن حمد نائباً أول لرئيس مجلس الوزراء",
-          "link": "https://aawsat.com/node/5357218",
-          "source": "الشرق الأوسط - الخليج"
-        },
-        {
-          "title": "نائب أمير الرياض يتفقد المصابين ويقف على أضرار الاعتداءات الحوثية",
-          "link": "https://aawsat.com/node/5357192",
-          "source": "الشرق الأوسط - الخليج"
-        },
-        {
-          "title": "دول ومنظمات تدين الاعتداءات الحوثية وتؤكد تضامنها مع السعودية",
-          "link": "https://aawsat.com/node/5357191",
-          "source": "الشرق الأوسط - الخليج"
-        },
-        {
-          "title": "وفاتان بشظايا صاروخ حوثي في الرياض... والتحالف يضرب ناقلات تهريب",
-          "link": "https://aawsat.com/node/5357140",
-          "source": "الشرق الأوسط - الخليج"
-        },
-        {
-          "title": "رفض عربي لاتهامات رئيس الأرجنتين للشعب الفلسطيني بـ«الإرهاب»",
-          "link": "https://aawsat.com/node/5357133",
-          "source": "الشرق الأوسط - العالم العربي"
-        },
-        {
-          "title": "البرلمان العربي يدعو لموقف موحّد وحاسم تجاه جرائم الحوثيين",
-          "link": "https://aawsat.com/node/5357125",
-          "source": "الشرق الأوسط - الخليج"
-        },
-        {
-          "title": "ضربات جوية وبرية تستهدف الحوثيين في 7 جبهات يمنية",
-          "link": "https://aawsat.com/node/5357111",
-          "source": "الشرق الأوسط - العالم العربي"
-        },
-        {
-          "title": "الحصار الحوثي على تعز يتصدر أولوية الدبلوماسية اليمنية",
-          "link": "https://aawsat.com/node/5357098",
-          "source": "الشرق الأوسط - العالم العربي"
         }
       ]
     },
@@ -160,54 +160,69 @@
       "title": "اليمن",
       "items": [
         {
-          "title": "حليف حزب الله يُسقط فرضية «وحدة الساحات»: إيران لم تأمر بالتدخل.. وهكذا وقع الاختراق الأمني",
-          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192374?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25ad%25d9%2584%25d9%258a%25d9%2581-%25d8%25ad%25d8%25b2%25d8%25a8-%25d8%25a7%25d9%2584%25d9%2584%25d9%2587-%25d9%258a%25d9%258f%25d8%25b3%25d9%2582%25d8%25b7-%25d9%2581%25d8%25b1%25d8%25b6%25d9%258a%25d8%25a9-%25d9%2588%25d8%25ad%25d8%25af%25d8%25a9-%25d8%25a7%25d9%2584%25d8%25b3%25d8%25a7%25d8%25ad%25d8%25a7",
+          "title": "اتصالات تعز.. كيف حوّلت مليشيا الحوثي الهاتف إلى سلاح؟",
+          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192494?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25a7%25d8%25aa%25d8%25b5%25d8%25a7%25d9%2584%25d8%25a7%25d8%25aa-%25d8%25aa%25d8%25b9%25d8%25b2-%25d9%2583%25d9%258a%25d9%2581-%25d8%25ad%25d9%2588%25d9%2591%25d9%2584%25d8%25aa-%25d9%2585%25d9%2584%25d9%258a%25d8%25b4%25d9%258a%25d8%25a7-%25d8%25a7%25d9%2584%25d8%25ad%25d9%2588%25d8%25ab%25d9%258a-%25d8%25a7%25d9%2584",
           "source": "يمن مونيتور"
         },
         {
-          "title": "تسلسل زمني.. كيف صعّدت إدارة ترامب ضغوطها على كوبا وصولاً إلى الضربة العسكرية؟",
-          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192362?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25aa%25d8%25b3%25d9%2584%25d8%25b3%25d9%2584-%25d8%25b2%25d9%2585%25d9%2586%25d9%258a-%25d9%2583%25d9%258a%25d9%2581-%25d8%25b5%25d8%25b9%25d9%2591%25d8%25af%25d8%25aa-%25d8%25a5%25d8%25af%25d8%25a7%25d8%25b1%25d8%25a9-%25d8%25aa%25d8%25b1%25d8%25a7%25d9%2585%25d8%25a8-%25d8%25b6%25d8%25ba%25d9%2588%25d8%25b7%25d9%2587",
+          "title": "غارات جوية تستهدف مواقع الحوثيين في عدة جبهات بمدينة تعز",
+          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192472?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25ba%25d8%25a7%25d8%25b1%25d8%25a7%25d8%25aa-%25d8%25ac%25d9%2588%25d9%258a%25d8%25a9-%25d8%25aa%25d8%25b3%25d8%25aa%25d9%2587%25d8%25af%25d9%2581-%25d9%2585%25d9%2588%25d8%25a7%25d9%2582%25d8%25b9-%25d8%25a7%25d9%2584%25d8%25ad%25d9%2588%25d8%25ab%25d9%258a%25d9%258a%25d9%2586-%25d9%2581%25d9%258a-%25d8%25b9%25d8%25af",
           "source": "يمن مونيتور"
         },
         {
-          "title": "حمدي شكري.. 11 عاماً في مواجهة الحوثيين بين أشرس المعارك وأكثر الملفات حساسية",
-          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192356?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25ad%25d9%2585%25d8%25af%25d9%258a-%25d8%25b4%25d9%2583%25d8%25b1%25d9%258a-11-%25d8%25b9%25d8%25a7%25d9%2585%25d8%25a7%25d9%258b-%25d9%2581%25d9%258a-%25d9%2585%25d9%2588%25d8%25a7%25d8%25ac%25d9%2587%25d8%25a9-%25d8%25a7%25d9%2584%25d8%25ad%25d9%2588%25d8%25ab%25d9%258a%25d9%258a%25d9%2586-%25d8%25a8%25d9%258a",
+          "title": "خلايا الظل الإيرانية في العراق.. بديل سري للفصائل وتكثيف تدفق السلاح",
+          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192467?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25ae%25d9%2584%25d8%25a7%25d9%258a%25d8%25a7-%25d8%25a7%25d9%2584%25d8%25b8%25d9%2584-%25d8%25a7%25d9%2584%25d8%25a5%25d9%258a%25d8%25b1%25d8%25a7%25d9%2586%25d9%258a%25d8%25a9-%25d9%2581%25d9%258a-%25d8%25a7%25d9%2584%25d8%25b9%25d8%25b1%25d8%25a7%25d9%2582-%25d8%25a8%25d8%25af%25d9%258a%25d9%2584-%25d8%25b3%25d8%25b1",
           "source": "يمن مونيتور"
         },
         {
-          "title": "إصابة 12 مدنياً بقصف وقنص الحوثيين في تعز",
-          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192355?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25a5%25d8%25b5%25d8%25a7%25d8%25a8%25d8%25a9-12-%25d9%2585%25d8%25af%25d9%2586%25d9%258a%25d8%25a7%25d9%258b-%25d8%25a8%25d9%2582%25d8%25b5%25d9%2581-%25d9%2588%25d9%2582%25d9%2586%25d8%25b5-%25d8%25a7%25d9%2584%25d8%25ad%25d9%2588%25d8%25ab%25d9%258a%25d9%258a%25d9%2586-%25d9%2581%25d9%258a-%25d8%25aa%25d8%25b9",
+          "title": "واشنطن لمجلس الأمن: لن نسمح ب”حوثي” آخر في الكاريبي",
+          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192463?utm_source=rss&utm_medium=rss&utm_campaign=%25d9%2588%25d8%25a7%25d8%25b4%25d9%2586%25d8%25b7%25d9%2586-%25d9%2584%25d9%2585%25d8%25ac%25d9%2584%25d8%25b3-%25d8%25a7%25d9%2584%25d8%25a3%25d9%2585%25d9%2586-%25d8%25b6%25d8%25b1%25d8%25a8%25d9%2586%25d8%25a7-%25d9%2583%25d9%2588%25d8%25a8%25d8%25a7-%25d9%2584%25d9%2585%25d9%2586%25d8%25b9-%25d8%25b8%25d9%2587%25d9%2588",
           "source": "يمن مونيتور"
         },
         {
-          "title": "الجيش اليمني يستهدف تجمعات ومواقع للحوثيين في جبهات مأرب",
-          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192351?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25a7%25d9%2584%25d8%25ac%25d9%258a%25d8%25b4-%25d8%25a7%25d9%2584%25d9%258a%25d9%2585%25d9%2586%25d9%258a-%25d9%258a%25d8%25b3%25d8%25aa%25d9%2587%25d8%25af%25d9%2581-%25d8%25aa%25d8%25ac%25d9%2585%25d8%25b9%25d8%25a7%25d8%25aa-%25d9%2588%25d9%2585%25d9%2588%25d8%25a7%25d9%2582%25d8%25b9-%25d9%2584%25d9%2584%25d8%25ad",
+          "title": "إزالة نقاط جباية غير قانونية وإحالة 8 متهمين للنيابة في المهرة",
+          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192459?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25a5%25d8%25b2%25d8%25a7%25d9%2584%25d8%25a9-%25d9%2586%25d9%2582%25d8%25a7%25d8%25b7-%25d8%25ac%25d8%25a8%25d8%25a7%25d9%258a%25d8%25a9-%25d8%25ba%25d9%258a%25d8%25b1-%25d9%2582%25d8%25a7%25d9%2586%25d9%2588%25d9%2586%25d9%258a%25d8%25a9-%25d9%2588%25d8%25a5%25d8%25ad%25d8%25a7%25d9%2584%25d8%25a9-8-%25d9%2585%25d8%25aa",
           "source": "يمن مونيتور"
         },
         {
-          "title": "متحدث الجيش اليمني: 872 قتيلاً وجريحاً من الحوثيين في 1021 عملية",
-          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192348?utm_source=rss&utm_medium=rss&utm_campaign=%25d9%2585%25d8%25aa%25d8%25ad%25d8%25af%25d8%25ab-%25d8%25a7%25d9%2584%25d8%25ac%25d9%258a%25d8%25b4-%25d8%25a7%25d9%2584%25d9%258a%25d9%2585%25d9%2586%25d9%258a-872-%25d9%2582%25d8%25aa%25d9%258a%25d9%2584%25d8%25a7%25d9%258b-%25d9%2588%25d8%25ac%25d8%25b1%25d9%258a%25d8%25ad%25d8%25a7%25d9%258b-%25d9%2585%25d9%2586",
+          "title": "حصار وحرب تعز.. قراءة في الدوافع العقدية والتاريخية للحركة الحوثية!",
+          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192458?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25ad%25d8%25b5%25d8%25a7%25d8%25b1-%25d9%2588%25d8%25ad%25d8%25b1%25d8%25a8-%25d8%25aa%25d8%25b9%25d8%25b2-%25d9%2582%25d8%25b1%25d8%25a7%25d8%25a1%25d8%25a9-%25d9%2581%25d9%258a-%25d8%25a7%25d9%2584%25d8%25af%25d9%2588%25d8%25a7%25d9%2581%25d8%25b9-%25d8%25a7%25d9%2584%25d8%25b9%25d9%2582%25d8%25af%25d9%258a%25d8%25a9",
           "source": "يمن مونيتور"
         },
         {
-          "title": "المركزي اليمني يناقش موازنة 2027 وتشديد الرقابة المصرفية",
-          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192345?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25a7%25d9%2584%25d9%2585%25d8%25b1%25d9%2583%25d8%25b2%25d9%258a-%25d8%25a7%25d9%2584%25d9%258a%25d9%2585%25d9%2586%25d9%258a-%25d9%258a%25d9%2586%25d8%25a7%25d9%2582%25d8%25b4-%25d9%2585%25d9%2588%25d8%25a7%25d8%25b2%25d9%2586%25d8%25a9-2027-%25d9%2588%25d8%25aa%25d8%25b4%25d8%25af%25d9%258a%25d8%25af-%25d8%25a7",
+          "title": "تعز.. 16 ضحية جديدة بنيران الحوثيين",
+          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192452?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25aa%25d8%25b9%25d8%25b2-16-%25d8%25b6%25d8%25ad%25d9%258a%25d8%25a9-%25d8%25ac%25d8%25af%25d9%258a%25d8%25af%25d8%25a9-%25d8%25a8%25d9%2586%25d9%258a%25d8%25b1%25d8%25a7%25d9%2586-%25d8%25a7%25d9%2584%25d8%25ad%25d9%2588%25d8%25ab%25d9%258a%25d9%258a%25d9%2586",
           "source": "يمن مونيتور"
         },
         {
-          "title": "حصار الحوثيين يراكم 37 ألف طن من النفايات في شوارع تعز",
-          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192341?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25ad%25d8%25b5%25d8%25a7%25d8%25b1-%25d8%25a7%25d9%2584%25d8%25ad%25d9%2588%25d8%25ab%25d9%258a%25d9%258a%25d9%2586-%25d9%258a%25d8%25b1%25d8%25a7%25d9%2583%25d9%2585-37-%25d8%25a3%25d9%2584%25d9%2581-%25d8%25b7%25d9%2586-%25d9%2585%25d9%2586-%25d8%25a7%25d9%2584%25d9%2586%25d9%2581%25d8%25a7%25d9%258a%25d8%25a7",
+          "title": "المركزي اليمني يستعد لإطلاق أعمال شركة المدفوعات ومنصة موحدة لتداول العملات",
+          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192449?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25a7%25d9%2584%25d9%2585%25d8%25b1%25d9%2583%25d8%25b2%25d9%258a-%25d8%25a7%25d9%2584%25d9%258a%25d9%2585%25d9%2586%25d9%258a-%25d9%258a%25d8%25b3%25d8%25aa%25d8%25b9%25d8%25af-%25d9%2584%25d8%25a5%25d8%25b7%25d9%2584%25d8%25a7%25d9%2582-%25d8%25a3%25d8%25b9%25d9%2585%25d8%25a7%25d9%2584-%25d8%25b4%25d8%25b1%25d9%2583",
           "source": "يمن مونيتور"
         },
         {
-          "title": "تقدم ميداني للقوات الحكومية باتجاه الراهدة شرقي تعز",
-          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192335?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25aa%25d9%2582%25d8%25af%25d9%2585-%25d9%2585%25d9%258a%25d8%25af%25d8%25a7%25d9%2586%25d9%258a-%25d9%2584%25d9%2584%25d9%2582%25d9%2588%25d8%25a7%25d8%25aa-%25d8%25a7%25d9%2584%25d8%25ad%25d9%2583%25d9%2588%25d9%2585%25d9%258a%25d8%25a9-%25d8%25a8%25d8%25a7%25d8%25aa%25d8%25ac%25d8%25a7%25d9%2587-%25d8%25a7%25d9%2584",
+          "title": "6 شاحنات أدوية تصل تعز.. ومسؤول: لا تلبي 5% من احتياجات الطوارئ",
+          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192446?utm_source=rss&utm_medium=rss&utm_campaign=6-%25d8%25b4%25d8%25a7%25d8%25ad%25d9%2586%25d8%25a7%25d8%25aa-%25d8%25a3%25d8%25af%25d9%2588%25d9%258a%25d8%25a9-%25d8%25aa%25d8%25b5%25d9%2584-%25d8%25aa%25d8%25b9%25d8%25b2-%25d9%2588%25d9%2585%25d8%25b3%25d8%25a4%25d9%2588%25d9%2584-%25d9%2584%25d8%25a7-%25d8%25aa%25d9%2584%25d8%25a8%25d9%258a-5-%25d9%2585%25d9%2586",
           "source": "يمن مونيتور"
         },
         {
-          "title": "حمدي شكري.. رحيل قائد ميداني من مقاومة الحوثيين في عدن إلى معركة فك حصار تعز",
-          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192334?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25ad%25d9%2585%25d8%25af%25d9%258a-%25d8%25b4%25d9%2583%25d8%25b1%25d9%258a-%25d8%25b1%25d8%25ad%25d9%258a%25d9%2584-%25d9%2582%25d8%25a7%25d8%25a6%25d8%25af-%25d9%2585%25d9%258a%25d8%25af%25d8%25a7%25d9%2586%25d9%258a-%25d9%2585%25d9%2586-%25d9%2585%25d9%2582%25d8%25a7%25d9%2588%25d9%2585%25d8%25a9-%25d8%25a7",
+          "title": "أمن منفذ الوديعة اليمني يحبط 4 عمليات تهريب مخدرات إلى السعودية",
+          "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192443?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25a3%25d9%2585%25d9%2586-%25d9%2585%25d9%2586%25d9%2581%25d8%25b0-%25d8%25a7%25d9%2584%25d9%2588%25d8%25af%25d9%258a%25d8%25b9%25d8%25a9-%25d8%25a7%25d9%2584%25d9%258a%25d9%2585%25d9%2586%25d9%258a-%25d9%258a%25d8%25ad%25d8%25a8%25d8%25b7-4-%25d8%25b9%25d9%2585%25d9%2584%25d9%258a%25d8%25a7%25d8%25aa-%25d8%25aa%25d9%2587",
           "source": "يمن مونيتور"
+        },
+        {
+          "title": "مجلس الدفاع اليمني يشدد على أولوية كسر الحصار عن تعز",
+          "link": "https://aawsat.com/node/5358184",
+          "source": "الشرق الأوسط - العالم العربي"
+        },
+        {
+          "title": "إفشال هجمات حوثية على الجبهة الشرقية من مدينة تعز",
+          "link": "https://aawsat.com/node/5358110",
+          "source": "الشرق الأوسط - العالم العربي"
+        },
+        {
+          "title": "كيف حوّل الحوثيون التعليم مساراً لتجنيد الأطفال",
+          "link": "https://aawsat.com/node/5358109",
+          "source": "الشرق الأوسط - العالم العربي"
         },
         {
           "title": "عدن تحتشد في مظاهرة رسمية وشعبية تضامناً مع تعز والصبيحة",
@@ -258,36 +273,6 @@
           "title": "الحوثيون ينكِّلون بسكان «مشرعة وحدنان» جنوب تعز",
           "link": "https://aawsat.com/node/5357354",
           "source": "الشرق الأوسط - العالم العربي"
-        },
-        {
-          "title": "نائب أمير الرياض يتفقد المصابين ويقف على أضرار الاعتداءات الحوثية",
-          "link": "https://aawsat.com/node/5357192",
-          "source": "الشرق الأوسط - الخليج"
-        },
-        {
-          "title": "دول ومنظمات تدين الاعتداءات الحوثية وتؤكد تضامنها مع السعودية",
-          "link": "https://aawsat.com/node/5357191",
-          "source": "الشرق الأوسط - الخليج"
-        },
-        {
-          "title": "البرلمان العربي يدعو لموقف موحّد وحاسم تجاه جرائم الحوثيين",
-          "link": "https://aawsat.com/node/5357125",
-          "source": "الشرق الأوسط - الخليج"
-        },
-        {
-          "title": "ضربات جوية وبرية تستهدف الحوثيين في 7 جبهات يمنية",
-          "link": "https://aawsat.com/node/5357111",
-          "source": "الشرق الأوسط - العالم العربي"
-        },
-        {
-          "title": "الحصار الحوثي على تعز يتصدر أولوية الدبلوماسية اليمنية",
-          "link": "https://aawsat.com/node/5357098",
-          "source": "الشرق الأوسط - العالم العربي"
-        },
-        {
-          "title": "تعز تستنفر رسمياً وشعبياً لمواجهة الحشود الحوثية",
-          "link": "https://aawsat.com/node/5357097",
-          "source": "الشرق الأوسط - العالم العربي"
         }
       ]
     },
@@ -295,79 +280,29 @@
       "title": "الرياضة السعودية",
       "items": [
         {
-          "title": "الروماني كوزمين كونترا مدرب العربي: لم أتلق عرضاً رسمياً للعودة إلى الدوري السعودي - جريدة الشرق",
-          "link": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxQTGtVazk0VGNiMGEtQkJ1ckdTRzhLX2g3b2JzdU0zWkdyREV5UXpLTndISXFkMk10WEhPV0ZDM2RoYXdtS2Npbkl3SjBnTjBBaWRKcjY3WUtMdWVHbzk2ZWJiYWEyZGJRM0pDOXdaUkttTmxET3VHX2M5VlhYZkdrcG9ISFhmRzJhMkI5cVJiVWNlbmlZeVowSEFBVVpYc1NWaGprMDBOd19pMTktM3l2NVIwSFhUakRxRkRGSHNPbndmVldQaG9BWllMQm5LQTVnVmg4NWV1SDJscTNQdDdSU0hYX01vZWd1bmh3aGtxWFNoT1NCcG5Oam1xTk9uMGFtTUtXUlZhdmRROEc1SWh6TnRDQ1Vfb2hYbDhPZ1czbFkwRnR2Znk5cU5WdUlZQXJiNW9wMU54RjlGemhkRlhHTW5XZUoxbFdwdV9YSF80ZEVaTVNodndUTnVnOXF2WWdNNmxkbXNER2RQeEVoOXVHLUVaY2E0dU93T3FFemZNUWxYZUU0aC04dTl4cGx1VERzNVRhS1A0U1cwS1N6cUtoWmxKZ19FbkJyYlI1YVJNNUVqdjYtNklna2swMnpJYm9HTVYyWXNFdUlTTEU0ZFlRYTV1Yk13T001Y0hLLVBXNE5XVXo0NU1NWXVvR1RQdkhhTGcwYmRVZHNnN3R1RWREU3BVMUktdGwycThTWVJXNHRHa3NHZ3M5WmMxalJLdXBFS25KRGxIOWpaQms4eFlYMUFsTWtvM0hNeFBzUFdDQUt3dUkwemZEdElLRkhLSVBNZm9EUi1QSktNT0pKWWJkeG9FUDdER3pmcTBqT0NVYWdNVmpnOVhTUVhR?oc=5",
-          "source": "جريدة الشرق"
-        },
-        {
-          "title": "الهلال يجدد سعيه لضم حكيمي ويستهدف باكولا في الانتقالات الشتوية - https://alsaudi.news/",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52THNFTnRuTmlBRU9BYnlUM2NTalRZNmNjemI4SnRlQ2lXdDJkaV9ZUGlqRVNHdzRUbE9hVWxZb0I0eXFCbDZpM0tfOGFDcUswdkE?oc=5",
+          "title": "نادي العلا يقترب من تحقيق حلم الصعود إلى دوري روشن - https://alsaudi.news/",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KZW95TFpWV1R3SDN0V0pMQWZIYjEzNGxZaS1wSU5NOXNVY0RZT1dsLVRLLVlmZHFxa2tBcDFKMDFSQmJJakdzZWJqcENXYWtfUmc?oc=5",
           "source": "https://alsaudi.news/"
         },
         {
-          "title": "صراع بين الهلال والنصر على ضم أفضل لاعب في النسخة الأخيرة من كأس الخليج لكرة القدم - جريدة الشرق",
-          "link": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxNM1A1ZE1ZMW95YkpJM3FneTZCUDZTN3EtRXdlaWdPWE9SWW5sbzkzVXk0RGlUOXVvU2Jid3ZIT2VncTJnbWNLMWNEMDMxYTVGTDNpQXRyQWp3X01STWQxR3VTb3M1czV3Vk1yRXU1ZHRXUzFxeE1nelVPYlRJUzZ6VlpORlpvVXBxREJiLXRuMmFybnJXTDlocy1SSFJoX19Zc3VmMTQzRU1hRElYQVIxSG0wUHRUWG5pbzcyVHU3Z1RaQ1RLaExhV1hFQ24xRDAyd1dPVTVUSTRYQXNNU0ZnNi1rRzNuejcwODZkNkZtM190QXhPZmlZRlctbGhnS2lITzJSSWxOekpOc2RWVVFrOGV6aTN6Vzl0a3dKSTFxUXhiak1FRW41WU80Q2FqLUxIeWl6QlVNN0ZnNUpWVFJ4Wlllb29MOHdqYzhIOWRNWmxkblBjUG5UVlI3Y28wejRCSHVfM2MtT0ZUTndFN1V0UmwwUUM0WGRCLVdWMmh6dzNNQmpUQVBma3pBc0Q4Rnp3Z1BaZXBDdGJCOEhWVXFCVzZyYkkxVWlSR3ZqMF9FZUp4S1hkSndKR0pFZXppVzNGSC1KcWxDX0hfT2xJWWcxWkY0Y1JiVklFTjU5a2lQMlFUVllMTkpUbks3SEZ1TEJNdWloU0RVdk1zXzBEeHJfYmMtSUtZUGRaZUZUOGRMQ1lINmlSLWpjTEUyNkIyb1pJMHlrQU8wSXByVmxrcFVjS0N5REY1SFJZOGVGclN2RnpINjRjY3NzU0E0R1hEZzA4Z2xNQU5nNTdwRmZFVWR6MXJfVG9pZVRYTWlvN0lqSUJjb2VwZUhIZXZFVjgwUQ?oc=5",
-          "source": "جريدة الشرق"
+          "title": "الاتحاد الآسيوي يوثق إنجاز الأهلي التاريخي في دوري أبطال آسيا للنخبة - https://alsaudi.news/",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVeUdFbHZJYjhQMkd2dzl5S1ZPRlVRQldXZ3lZUE50S3NvdDgyaGt4RlZkSzBEb0R6QVNzTG9BdllJZkI1WWRKWHhoaUhiWHFURWc?oc=5",
+          "source": "https://alsaudi.news/"
         },
         {
-          "title": "صدمة لهداف دوري روشن الموسم الماضي.. وفاة زوجة كينيونيس - الشرق رياضة",
-          "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOWDJTWGZlS0QyWkR5X1lLcEVRbEhPdVN3UjJZRlJSdWJYc1Bzc3c4aHBqSzM1aktUZTVVdGMzRHVkbGhCNEhQbmxja3RDZlBpMmN4My1EWEZnU1N0YUcyd2l0WDI0ZXpySW1pYnNIajVPaEVUMlFHMWRFR3piRm9uckVsbzJjUlBtQjYwdWczcXd1QWd0aGltSTRPRnpRN25JZ2hKY1Q2M2hINHR0eUdGWUlDeC1yejNjZGxHMEN0ak50RHdaMll1S2xCeWRxS3pPUDB1aU9rXzFaUUIyRnd2WU9iZ0VramtWTC1nNVNiWEZtc0FyanV5SndDY3d6R0Q3bjIycnpiZDEtcXFwVHNzQ1pINW5WaU5TcW9DczY4TFYtMi1ZWlNvNk8wWWVtRkNUejM2NThFcE1lU2ZULXRLQkphUElNOEN5ZFdGa0ZOVndURE1qMGVlX194ZkVYbG5wV3lTSUNFNnFPRUV5RHZDRzZfYkhETEdFelAzWFRoanQ0dzNZb2R2MzRZeEEyc0xHZUhHQVpfWENRS0EteUt4NnJqN2dUdTFKOXV0aDNGZk1FYkVrODVSbXFOQmtOS3F3QUwxNE5pZHQ?oc=5",
+          "title": "دوري روشن السعودي: سر بقاء كريستيانو رونالدو في القمة في سن 41؟ خبير تغذية يكشف روتين نومه - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuZk9SOWRIVlo1Y2k4NnJ1YjJ6UWZzUnFTc1JROTE1MEkzd3Q0SW1XZGxBaEJmRFB0a1pQN2gyWWdabVZEa0cwcDZMSUxzdHVnZE1SbzY3VQ?oc=5",
+          "source": "懂球帝"
+        },
+        {
+          "title": "إنزاغي يتعافى ويقود الهلال في ديربي الرياض.. والنصر يواجه أزمة إصابات قبل القمة المرتقبة - https://alsaudi.news/",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xakhpUWREQWp0REVZYlpxRjhMdzg4OTg2bF82TEE5TmNIOV9CWXdETjRfX084QUswZVRzcU5tZUROSHhLdU9pd3VpT2lJQm5wclE?oc=5",
+          "source": "https://alsaudi.news/"
+        },
+        {
+          "title": "بند خاص.. النصر يحسم مستقبل جواو فيليكس - الشرق رياضة",
+          "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOTFdmMDE1cUlGWWhjTGE1QlZ4cUhBX3RWcS1NR0c3ZHBtUkZ2VGJuaU5ERlNOc0RzM1V2X1djRDdzcVBuZ3RWcHFPV2RCOXVaNVNTYkM2RUxkaFV5TTJSMUJrR2xXV210TGRiNmZSTWtIdGZJSUMtejFNNlBkYWpQOXl1ZzZGWTRpZWlhMmN6Z2dQVWJGQmVla1dyUEM5eU13UjRzSGZaWEJnOHZOQUZKeDEzcWVDMGdraHRVU0I1SVliWkVPeXkybzluMDNUbFg2WlNCU2xTaHRVcG1PSGxmd3pzY19jaFVCWnBEeUVKazRyc0d5cnF0YlJZSGQ0blY0VmVBMkJEUUtya25XaUhaWWRkbkhQUDdDcXBPMWJMc09hYUdJUVFRdDNpREg0a1d5VC1hNVdwT2tzX1YzNkdfcGFNY0N3NDBPb3VPLXM4eGxNYkVSc2c?oc=5",
           "source": "الشرق رياضة"
-        },
-        {
-          "title": "غياب إداري يحرم النصر من التصويت في عمومية رابطة الدوري السعودي - الشرق الأوسط",
-          "link": "https://news.google.com/rss/articles/CBMiigVBVV95cUxPMW5fVWxITU9pcHZLc2pndEMyOTVNVmozaGZPMmtZdXZ5aFVOLWhTZ01zOVZHLTZTYi11Um1oekdTLTlMVDVsLXM1cFVGMUZnaE0yTGxiTzE3eXI2RTZ1aEJ0cUl2YXpEaDFvWHVMeGw4N0VQM3J3ZUNwSmNQQ0dWV2trRk5GbGpNamJZUEJKUjFaaW02dlFnQ3ltQkFnQk1iMVJtdEJvMjFsTllnLXJjWWZtNFI5NkdHblpvZ1VsRS1kZW9oTXdVcVB2RzNFc3ZVUE1DSnZQTUMyQjJKcjFkQVFIdDhjTkZoUUhjZk45YnRtaTQ4QllKRnBUS2MyOUppUkpvc2NrZjJGdFM5ZFRIREh0OU1WU1ctQkJGUmJUZUg1SERobTNLamk2LUhfYXUxajdHQjNvSTFfV3loNU1WMm9QZ0E3LVVMeUxnSHczWl9uUjdrYUNEdy1UVkozMmJmazZPejVWcEVzaGFBMThlcGxtVzhOdXFtVE1zSUZHNEVXQjN5ZXF6RS1YbV9DekpvQXRNSlgzcVNqU0prbDJUYUVlYmY5OEJNY19ld3VaZmF6ZTNfT2p3U3VsbEd4cTQwQi12RWJ6OW1IU3hzWWpsQ24tOUV2VXpMeWlFdlY2c19YZjdBeHBuaEdpTy1BTVd6VTB0T2lPZ0lRTnBMNDltZHJGc3NWN0pVbm4taTJ2aE5iNDhDRDd6X2xjblIyOUlxX3ZMQ3hLNWtUaFgybXBhOURveE5jU1dvcUI2VjQ0bmxIb2ctQmNkZ2VkUGJzLTFrcmVXLTEzM01HLWtNQUJvTzRIeTRWNWVuOE1zb0VOV0hhWnZDVElhWGRrbU01d0wxYnduWVItS0dXdw?oc=5",
-          "source": "الشرق الأوسط"
-        },
-        {
-          "title": "صراع قطبى جدة على التعاقد مع نجم الشباب السعودي - المصري اليوم",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CSWtBTTVLbW93UEJMLWNGYUhFay1MeGlUTmh3YlJicVdCVkxKcFUxVEZBbWJrcXNKTFZhajBZOE9kNWVLUGVwc1ZxLVRvOWpYQ2gwU1RxWGY1VzJVT3Fr?oc=5",
-          "source": "المصري اليوم"
-        },
-        {
-          "title": "الأهلي والاتحاد يراقبان العنزي - صحيفة الرياضية",
-          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPdGhwdi1ja2N1TzlwZnp5TU8xWTd0UzhUU2NReFk5TW43cEhBeXYwWjZKQVktZkxNUHZKaTJhcDQ1V0dQV3ZreU1vaFhmcDh6bDJmMTNMZmlFZkpGdkNqQUdGTkZBUHF3MDVxTkptbkRwcWlMNHNEVzBwNFdYOU9pN25MbHA4VGtSYlRZYXhmLWFvWU9Ya203X1JtM3VIQzVWaTJQSzdxcHlIcVlrTnhnc0pkWU9TczdPRVplUE04V3JfbDloTTNPTGZMbEJuUjd1MVZjREFwMzZMOE5vVHdWU0lxbU9fbmpnWncyMGo1QmFZdVlTR3JNU3M1X0JFQWNJOWd1aDhUdHJrMmhRUE1zbkJ3cDJQYndIY19QNDdtc1NaZw?oc=5",
-          "source": "صحيفة الرياضية"
-        },
-        {
-          "title": "بول بوغبا: لديّ فرصة في اللعب بالدوري السعودي - الشرق رياضة",
-          "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNTzZDRTBfQWI3MjRPQXczNm1EZnp2UzQzOENPVU9GakItcHRERk53VjJkekdHeHZhbFVsbXdBcHNLVG1WTUJxeld0dGJDVF9WSkh3WE9VVnFKOFdLMTRUdGdNbkc1Z1ZfZ3hSRWhzQ3dKRDNZVVc5Z3VKWEpMZ1N2eExzd1g4WkJSNjhoaEo5blBza2F4MFUxNndxUlpUd3FWUjNFQ1FMWWhUZ2pyUE05OGdEYkNrZ3JNOWdyYWx6YzJ2MHZ2TXppRTltY05KUEVGZ1NRYmJVdmZDd0NJTk1HRFIwWWlzcElKMFR4NVM2LTA3SUZ0MXVyR3l2dThsUm5WRlgxdGdSckVaQjlrOFZqVnEyQXJjOC11Y2ZjNUN6V0FXeE5aYThBS2FSbHZMLUFrSS1VRVQwWng3MHR4Mm1kX2lzNXJIb2pCeHVrQUZJOUdzYl9SS2QybUtNLVBoNE14di0tYnpNdGRmMTA1a19PTlF3VEgydmhOUWxxZmduOA?oc=5",
-          "source": "الشرق رياضة"
-        },
-        {
-          "title": "كونترا يرشح النصر والهلال للقب دوري روشن ويشيد برونالدو - jadwallive.com",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tWWEzbk5MTHJXQ1A4VURwNUNiYWlwb3NPMVh4VXJjSG1oNTRGV2xTUzdueGRGOUw3akJKbS1UMXRGSjh2cy1WUw?oc=5",
-          "source": "jadwallive.com"
-        },
-        {
-          "title": "إيفان توني يتصدر المساهمات التهديفية في دوري روشن - أخبار السعودية | saudi news",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX3JhaTZuQkRPSG45azJiY0tldGdKOFFiYS14VXl4NEJrUDNwUDh6TzFZVTdGcmR2WWtkclk0YTB2bHZQODFxU1djM2ZsaEVsNWFXNVNlczNQN0tZaTNYWXFpTmh3eHdYSTJBMWphNFdmeG01alVxTTIyQVhaMmREX3JZZDZmVHM?oc=5",
-          "source": "أخبار السعودية | saudi news"
-        },
-        {
-          "title": "إنفانتينو يزور ملعب أرامكو في الخبر برفقة وزير الرياضة السعودي - jadwallive.com",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1DUklrbDg1YXY4dmpuSE1fcERkdEthcFJGTm91U0ZZWVRBTlN5RkViZG5qVFRfU0VGTFJjN0xoWGFQS0VoS2pnOA?oc=5",
-          "source": "jadwallive.com"
-        },
-        {
-          "title": "الخلود يستأنف تدريباته استعدادًا لمواجهة الحزم في دوري روشن - صحيفة الوطن",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOHZ6b2YxSjFtUDNPVVRKYkVnbnFZOG9MVUtMM2pmYlV4aUU2VHFNa3FJN1diekhfTHRhS0JWZVhLc1RwRWhtcXB5RlF1dlJVcVdzbUJDTlI2SWpyOGZ5WWpCTlkwU2ZpQk1PUmhRRWFzSGs1S2o1ekgteFVjNUlfS2cxU3VGWl9ON1BzVVNCSWpRWmVVeDl1aUNkVHVpNWJodzBIcU9iVk82THZJeGJTeWJfMDUwd2lKYmlPd3htbTVlbFllTTlFa0FVeG8xY3RpNHlaakV6LXZoRnRkS0FtNTFxZllYWndDMXkwR0NTWGg?oc=5",
-          "source": "صحيفة الوطن"
-        },
-        {
-          "title": "سالم الدوسري يُطارد رقم عمر السومة أمام النصر في الدوري السعودي - الشرق رياضة",
-          "link": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxOVEJjYXZRN3BWaHpJdjA1WWtnaERUWDlQRmljRVlJYjM1NDBOTU1hRGxpdl80SDNGWFd4WF8zUzA4elpfWDM0akowUFlTeUswQWRvSi0tVzEtSmVNRWFJM09rQlFLTTQwRVZwc0RCR2VQMms0S0UzTFlSb2JiZTRNaUlyMU9xQTQzZ2hKQjF2T3FRMUQ3TmtacnpyUS1XU2owNVlvT1cza3I1NElHd0ZwNWw5eFVhY0J5bUtyb25jTUpTS2dadGVlSjkxWHA1ZTdjVTUzcWV6N3dzYkdkWElqVG9zdXhoZGhQVl9uMHJLakxVaTZITjgtZ0dDSDNRWFZubzFjbC1ROF80bVdibzFYb3Z0VnBKYl9UbEtGeDNodW1PUGhESXRjUTF3R2tsQzhTTGpKSGZOanRuZkZFUEhRTmc5ZEFzaUZndENuUEhqTDRUWGJTV3RtbVR4ci1NTGY0bzNhOXdRSVY5UmxLTElmMVcydnQzWnQycEVZb1ZaUVgtNTEtUnV4ZVFsc0xJRmZFQjJYbVlwbURpQjZyS1ZFdnpZZTluU2tPaWNNZUZUeDc0U2FQVEhxR2kyYVd0VzN2WVNYM0VEZXV4YV90Yy1McUZraWxlc2RVcVJKOWtUcnJaZE9OR2pUNC1B?oc=5",
-          "source": "الشرق رياضة"
-        },
-        {
-          "title": "أشعل سباق ميركاتو الشتاء بين الغريمين.. الهلال والنصر يتنافسان في نجم \"خليجي 27\" - الجزيرة نت",
-          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNVjMweks0RTNINm43U29vRG1QaWd4N0pkMzZodGFVYWp3MDNXb2ZFLUtjSm5nQUlJRXNOTUVpUTRnUGl0MUFEM184MkhQdmM5b2FHTG9tWmI2alFiRmVXSjdtRlRhanlTRFZ6TlpxV2c1MmpOb1JqYkdpb3BZMk5VbTRDeklYOHQ5ZTB0d3l5aE9fWDgyTkV5LXZ4eHo1UTd6NDJzT2NsX0RFblZqbFc3RUtYTU05UDkxRjdEWU1lYW9COTVHV2dPSDQ4NnlWSWNfMFJQcVl0end2ZzJpTVE0SWpTWHdJUEhhWkY5dEJpbl9JbUw5MkhjeE5leThseUJ4UDhiZDhydVBtQnRRRllNNjNnLUFmYUVQNEI4ajZIYnQxMjhuUlcyWnpzUW4wYlRJUWREdkpEUmhrZGs?oc=5",
-          "source": "الجزيرة نت"
-        },
-        {
-          "title": "مارتينيلي وواتكينز وسامرفيل.. اختبار الهلال الأول أمام النصر - winwin",
-          "link": "https://news.google.com/rss/articles/CBMilgRBVV95cUxOZEU1YUh2bkg4cXNlRl9fczhkTmx6Mmt3YWhTcjRuSVVVVDgxS21fOGJ5X2MwR05rZjRELTFsaGh5T1l6MUM0Z3pEaVVTcjA3Zy1zRDkza0dFYWRIQXVkZjk3LXFoaUVrT1YxUXh0eTFpX2ZYWXd0YVNscWxNNkJkTTRpRVN1dVZxREVqV1JOaTVRb0lSTGdFOVFiZnQtRGxMRU9Jb05IclRDUVpRSjdXSUlQNzJHNVRZMTMzRU1oazlsS2ZmYkxRcWZPM1dJbUNfV3V5ODB0U0ZYekdFVnlfR0loeC1rME96eWVlUUtnOXAxb3dTOENaZ3E5bU4zVDRmVlAwSi1aQ1hhRFJMYW9Ba1IwQ0FySWlPWU43ZWFaZVZ6SEJaZjFOX2tSREVsUThtZDVXczItMGVKNjQxS1pISTNleHZLUXQxX0U3bTRjMEJXRzFjSG5PM1FCR0lNR200czNkdE1FaEE0SjQzOTl0S0NjWHZWZnRpNUR6em5ZT2JnX0I2Wl9sV01GY0lQT3ZtMDZJT2Npb1J6eEg3WTdOS1JvcnNaSHVmT2ZDQ2t1c0VhenMwb3JRM0J0TVZqR3NfcUNkbGFEVFNHbWZGc2QyZkdSU2FwUjhRckg1UVo0dkYyT3dQQmVEWFJWSDVfa0E3ZlNoTVo4bnd1X2RiemtLU2pxaUVtUHpmZFpMcVhubWRNcFViRWc?oc=5",
-          "source": "winwin"
         },
         {
           "title": "16 أجنبياً لكل نادٍ في الدوري السعودي بدءاً من موسم 2028 - 2029 - الشرق الأوسط",
@@ -375,74 +310,124 @@
           "source": "الشرق الأوسط"
         },
         {
-          "title": "كريستيانو رونالدو يسعى لتعزيز أرقامه في ديربيات الرياض أمام الهلال - الشرق رياضة",
-          "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxPM05RQVIwOXRCUGctZ05iREQwR2hNUFZhSTdYUVRWS29DRmtLU1dubllGdFN1aXdMLWs1VHlMVlp6M1lnZzFFUkx5cUpwSm96SVdIdnl1d0RPRWl1dXBYNDZHd2dnVlRmTHcyTjU4SzJIcG1obWYwUktfLWlWWFk3VU5XaFYyQ2FaZmdqaldOaU1FbDlvMHRXMFZic2ZLSVJvdk0wWEktYUlCSTNfdVF2c3BaY2lObGlzOWpPYjlKck9CX2h6aXFvZGJfdnVlSjBodjBvSWZybGJHVmZDcEl6ZnpDTG1vNW9mWGpteC00UVRlR202VTNMQllrYUNpQkd3V2Y5SU9zVEZCVWh6a2Z1VjQwRmVlNUVxMHZFV2ZwTXUxVmVka1o3aWtna0FCeHY1dDk3VVhBUVQ0cno2UmYxa0F2UEZYMTZoeWtzWWZPc3R1NkVhbUVoenpfcUpUOWFENngtMi1jZWFhdzRHdm5FNmFIQ2lpLWJkWHFaaWtQbWRxUUtQcHhnXzJNS20zbjM1aU9ycUJQTlBybDRHRmlGNm1WRDZKeEg0ZHhIMG9US0JfLTJBWktqUHZkdUtUY0dtcEZiUkJ4N1MtNkR6OVN2Q3lFdmZkR0VrM1pEVm03UGE?oc=5",
+          "title": "بالأرقام.. من الأفضل هجومياً بين الهلال والنصر في دوري روشن؟ - الشرق رياضة",
+          "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQbzdpcnNtWDM0RVJHNHBFemQtZTlnMGVxMHAzemExdlNtbGhyc25venFiM0lBcUtiUmdkNzBzcUZCQWdKbFY0R3dHcUlJb3c5VF9lOFZQOTBMQnpwdmVEWG9qTHRyQVdEdzBILVNVaVdBWm44OXdueWZ4Qzl0TURoai04MHBuZTQ1cUk2RktBSVVNRHBBZHlMMWtnalBXTjR6WTlSMnJ1YmNGUnhubzBzREstMUxHMk5ESVVDMTN5Z1p3Y1hpRjRMSTQ4bzdoNDYtQVBQa002ZUo1OTJMTlZkLVlmQWdadGZwS0czZ253bXd1ZXctS1o3cTl1RDBoaEFON3piODFzTS03cDFoempPc01xam42aW1jYVFwakpHMndQMUdMa0xqOWVfVUs3N3F6WE04SXVna0ZCMWswbnBiY3I4Q211WXN3Vkh6M0dpb1JsLVoxRkJZSzFMSnF4RXVvQnZfWEpmOWljLWc2SU8zS0MtRmp6VFFoVEJOOF9rZXVUSjhtUko1N2lLZ24wYks3V3JSUVUtejFmWUFCWlNDSFlRRzg2YktiSXBNcko0bjRodlZEZUU5a09wRlpuUDlsQkVHMmRBUGQyd3kwX0ViXzJPMDFLTWp4WFE?oc=5",
           "source": "الشرق رياضة"
         },
         {
-          "title": "لاعب جديد يشهر إسلامه في الدوري السعودي - صحيفة الخليج",
-          "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPUGw0QmZ5dkI1UEhzdDFseHhfYTZieGsxbTFqT1JkUHA1M3d2dHNtX3NndE82N2I1THpsV3AxRkZVZnU0TUFpUzEtLS1YQjVfWTNCS1BMZlYwbi0yczEzemgyaEdhV3BtRHctNHA0bVVtMnNDZzRpVVN1OEQwQ1Ztb2JEbmdPMk9JX3VUOGQzOU9BNmdnY2xKMlo4VUtLVGM5bXg4QUF3V01QY2dhV1lhbTM0MWtvc1JEYUUzTEtkVURwcTgySXFtU2FoWFJKQVlpakY4dHFNNzNDRFhzMnY2aHBwVmR0SjFEVmZzLUlIdHlsejhIMmJrVmhuZXMxWHNLYk95RHRtWFRPY1YwYzkzOFdocTd4OG5WWVhnNVVzTUVhNDFjMlVnSzlSc3F3STlYSXlMdjdmS3R6ZEpPWjJEMXZ0a1NnT0c3djFZelpwSXFCMlVqT2dTRUZ4WHI5QXd1SHVaZnZ6ZEREMVNyUTdHNXFEYzA5dll0NUwtTXlDOHZDSUl0SnlWLXdaZkp0T0xFWjZFYzMxYVJnbDl3cHIyeTdGNGZPTzRCVHZoOF82U0NwRi1zV3pyNUdrRy12RUJJRmFra0ZFOVh1QXIydHRPSy1MQlU2dm45?oc=5",
-          "source": "صحيفة الخليج"
+          "title": "45 مساهمة تهديفية للرباعي البرتغالي قبل ديربي النصر والهلال.. ورونالدو على بُعد 8 أهداف من الألف - صحيفة أحوال الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vOXVYQ19MankzTC1rbTg3bzBaZFZHTzBIczBSTWtzX2NTOUZ3ZHNhSDMtenZWVUllNXZwOWRrNklwd1pid0Vz?oc=5",
+          "source": "صحيفة أحوال الإلكترونية"
         },
         {
-          "title": "الاتحاد يتصدر الحضور الجماهيري في دوري روشن 2026 - عكاظ",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hZ1lwTXVuT0FWZzIzQWo3WlhvMklkUUU4bndDdVpTQnlDeEdkU2NoMTFFakFULW5zWUZXSHZzdklxM2ZQMkp4amVOQ09reXBDTUHSAVRBVV95cUxOYktXaGY3djFEMEZ0eGF4ZEpEVzJMb25kNk1VTXBteGZtcEo5OXpFUnM3NTRDVWd3SnR4S1hmTlFQTlY0MHNNME01SWluOHZwbW1OU0M?oc=5",
-          "source": "عكاظ"
-        },
-        {
-          "title": "إيفان توني يتفوق على نجوم روشن تهديفياً - عكاظ",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZaE4xWkdodlJyem44ZWJCUExLNkw4clFieENDODNQb09NVlVfUDhJX1VNZGxHQVc3MFRXWjlGZW1uLWNjN19NbmlPSVhNUVNDUmfSAVRBVV95cUxNX2FkMXlKd1hYdmthRU9ydnpSZk5qSFlWeGludV9qOEJETTkxRk9XX3poU1BmWnY5YzVGVnJMNHZNdHM5eWZsWWtrVVRncEZXX2tkVWY?oc=5",
-          "source": "عكاظ"
-        },
-        {
-          "title": "إنزاغي يهدد رقمًا غير مسبوق في تاريخ النصر السعودي - winwin",
-          "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxPWmY2bWRyaG1TQnBTLWltSjZIbGVfOF9SdlhVaHhfTnY4eXcweXZTaUJHaVc3ZzBMUWhON0Y2RmpmZ1ZET0luUU1VTHZTcVNQOW41YzY4NVR2Nmhzb3c5elc3cDRYZl8yOGRON19SX1RVVUctWG93MDREbUhraFRhWTRTeHk1QUY4VEEtdm9hTFg1aktWMklDbmJBS3hsaDVVX0hqVko0UkpiZGZGd2ZlZFhhSXo1YUJFRFhFOHJDcHlwR29ENU1XS1ZzaFMyd0JjeGx2U1ZxcGdjRUZ0Qjhxc3ZBZldORHl6OU1nc0JKSWlfcHJTWWJfWUZ3VVNUUFotaENmVUhwOTZfOVowNEdtdEQ5d3NsYmpxNkF0RXQ4Vk1yMm5UQUZvU2dwLUhuQ1k3S2FNR2pWbVFHMjRQSTlZaW1tSUFqamFWQVZ3WHNjSGVBcHBGa1ZzNjBtVmlBeG9aZGE0WUNjcWVVNmJIcnFEWXFWTDZNT0xwNzB4c25BaVFWTkFSYTNTVUZOcF9SLW42YVU0Y3hGb3RTdzJiQ2JWci16dEhpQXBaZHlyQ2FieG52VGZDMmkyNm9nMlZRemV2UjNNbEVGMUxHYlg4ZW5n?oc=5",
-          "source": "winwin"
-        },
-        {
-          "title": "أبها يتصدر مشاركة السعوديين في دوري روشن - عكاظ",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04ZGMxQWhZQkk0SXJJRHMtTnNhcGdoRHR0Z3hsYklCZlZ2MWtKTXB0OS1DUVN0bHJFeGszRzM0RlRQTDZsNWxIc0t1VzRwRGZsdE9VQ09R0gFUQVVfeXFMUFhlZ01qN0VhMHpYeDROa2xDdE9IM2pXTzlfVG9hUXhURmw3UDFTejFTRG9ycUxxWEd5enFMTnpfZ1pFZHRFa0RuRTZZaGlHZzMzdWlB?oc=5",
-          "source": "عكاظ"
-        },
-        {
-          "title": "الاتفاق يختتم الدور الأول من دوري روشن ببرنامج \"اليوم الكامل\" - أخبار 24",
-          "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNSzBUa095dElYTmlYOEthUzRzdkw3MmVlQW84VlIwc0dFeGlWUm9nelRLdkxxc2phOGVuNVVtMERhbzJrZjI3RElPeGVqTWptc05kSWRNRVBIZWFnTmdhYkt0YWN3clBwdTBHVGU2dzNLZ0xkN09leHNGWlhNb3JqMmxPUHJJNnJEUWwwZ19Eal9DOXFOdVRMOFc1SzN5U01CaVVsa0tDU2R5eHBqWUpoa1FzYXZiWG9Xc0ZlSVdraFUwRFVfdjRaS3hsNF8wSGtHUEVvdDBjbk9rLTJueHdJSFA5SkI3RV9GOXVkRnFyYzRlX3dNMkN3bUhnRFUyVE10SkZjbHJzcGVVVElrTkhaY2R4X0wwaHU0RjVDTW5nUThUcXpkZl94dmFSaEFoQmhxVklsTFY2TGQ2a1A0Z294Q2dmU0VfV29fcC1KU3QwWnhfbzV3YW42NUVXaFVqNXc1ZUVUYVZhMVpJRVA4VHhwNEhIc2U4T3pyVy1HeGg5ZE5yWkVlbVRVb0RBekJTVlp5cmJxa2tFUDRkZEp2TzBJZW1wMTlSMXhRZGh4RDRENFFGSlYxcVVZcTRiWTdTb25WY2N2emREX3o5WjhsNlpORVhLcU41bHh4Q3lsRTV1alNZV0FSVXhES3N1d2p0UDhHd2NpM0tyZ3pBTTJuVFQ3enhpcmNWcndzQ0Z6RDJlbVNCRUJqUmVIdWswdjJYMHBZMnc2aEliZS1yR1l3RUtzcGVtc1BuaVdHVjh6dTVKdENsTTFZWlBQc0xKZ1p1ZHc?oc=5",
-          "source": "أخبار 24"
-        },
-        {
-          "title": "مصادر «عكاظ»: رونالدو يقود النصر في «الديربي» - عكاظ",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rSzIwWnhhTzZkbGRfemRXSWl1ZU9EV0pWbXFVT0N5N2NJZHBsa1dNVkxHOFVuajV2MWdaaVVJZ1pLaUg2MEdDMXBfbDdFY2lpckHSAVRBVV95cUxQLXFOT0JHUVlFdUpQcHhsRG9raXhHMmhjbVctdE0xYXMxdmNrNnJtR19CenNNTXZibjJFLThRUS02eFlzTFY0RVdHeTBxLW8wbVdydW0?oc=5",
-          "source": "عكاظ"
-        },
-        {
-          "title": "التعادل السلبي غير موجود في قاموس ديربي النصر والهلال بدوري المحترفين - الشرق رياضة",
-          "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNM2k2OFNUeUJybkc5ODJ6TkZWRFE3ZVB0ZHFENVhPTG15U19wQXNLNEpBZ1h5MFJnLVE4MGpXaFQ0ampmZjJqN3JyTEZYbkpJdjBLMU5xUUNFblZjU1drdUM2SjNJYmRJcGR0YVR2ejV6YV91QlNiWE1xczNlM2I0ZnFCS0tiRllmSXpfa2VKR1FwOWc2NGFjeWRGU1RDc3kyM3dxN21TdVJtZ0ZNelpwT0VONEUwMFhxTkZLd0d0cUtFa0ZYalNFZENlMDF6WFpzSkU1dVBJRkozc2RjLXB6RVdLOUpmM012X2lERFdTemlaYjM1MVlyODB5TGdJWGtBNGc3eVdDTzZwNEQtaHVXcW56SUhDaHlERDdTRW1wMHlCcmJ5dWpKaGNxT29WT2dINmppV2laZG1CZUpWRjZ5QWlwc0Y4eUliQWhVVkdQRU0zMnF6bmZXTzFHN2l6VFFWNUF4bFdiUXZSbW5IMDdLWWZTcG0zd080Y3ljcUM1UXo3aVdjNEc4bE5xYWVGX08wM0t6dExmdXBBU2ZDdkMySW03T0dReHA0MENqbE1ZbzJOWm0yejJuWVdRYjRPbW5WR1BYZXl4T2Y?oc=5",
+          "title": "جدول مواعيد مباريات النصر السعودي في شهر يناير 2027 - الشرق رياضة",
+          "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxQc3p0SzRTdjZDakk0aHV3bW9JU191V2lueVBUZWkxVFFlUVllcEg2VU9SNk14N3MtMGR3aHBIUlVFbU5oYm9uYnhDaWhsZ1dJYW51elhqbTFHdy1wZ29hNEdRcW1hZENvSlJQTFJiYTNpWVlEbG9mamRaZjh6blFiN1NnNXZZUllFYmxqNHB1UnZ4M3BhaHptMXc1bWl3ZURqdG9NYlhhalN3ZmZZc05ZQi0yTDBmcmNHbmdzNjgyVEIyLXFiQ285QV9qU3FjRThZU1ppd184S09ZQmw0c0V0N2ZmekFfMGNGaEwzWEhJWGM2OGRiMjdCSktpbVVfX1BOMklYU3JEb0RoaHFDLUFDRFpnQVdUZVExaUhzMkxIc19rY29MVnhER3ZsdTJqOUhjdDRyejA3OWdzelBrLU9RUWI4MHk1QXFYOUtycmdVcURKREtRcTZ0bHBGaE1FVWp4eW9mX1lUTGxFOFJwbTVmaFBSV0JfS01sSjhUZGo3dVBfQTNiVUc5ZUxGS28xcFhfdnRVTHVZaC1lZVZnMnc?oc=5",
           "source": "الشرق رياضة"
         },
         {
-          "title": "صفقة همام.. فصل جديد في صراع الهلال والنصر - صحيفة الرياضية",
-          "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQUmtOVkhxYmNmZTRsa29zUk1Dc1pMNVRKcDBxNWRMYlpsMWsxOE53Z1ZGVjI1Xzc2cmJsTHlTbmhiNzl6TEE0dGV6OXM5M25DY2lfMEM1RFlTTGMyQzNpakVYcFlEN21pc1dZS0ItRFVBNEZjX0hRSmxBWlRuSHd1cUN5Q0Y5czB2V0xuWXo4VzVKRjBaOUY3RjZnSnVfd25JUXFkMU1ZZUtEUHNyemZmWnJFQi1SeVIyVlF6NXhHQlNDR1owQWM3dEpkZFdIdmlfdVcwZHh6MC1oVkwySUxXV25oWUJNb1A1Y2tHTUxjb0tIMWlORS1LRjZrNVhQdFVqQmttVEctWXQ0cEpIWHBqejFHdmJLdXdBVkVCc1NMdk9ESVNzeHVYWEtuVTJIZzRhMTZLRXR0eUticjRrMnRRbEFzWHl3NldpbEwtMWRWWXdsa3RJaEFMS3J3?oc=5",
+          "title": "الاتحاد.. فرص مختار تتضاءل أمام التعاون - صحيفة الرياضية",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOX1RFNmwxaGR0ZHNEVUJueHpmeDVNNWxYUWc5cW9HWlNITWYxYmIxQVBmVnZ3T2x6VGplTDg3QkVjM0hjNE16N3JfNjJqQi1TbXlzTV8wZUhqYXpzb0gtTzBfNXNwMTBudU1meVdqeFNYRnJEM1p3LWJFNnptcnZQUzdRV2F2a0pHMkpvY0Z5YnQwdkViMGI1b05Zb1EteWtlbGxPenpNeGd3NEtDTE0xN2d5NkhZbTM5OEFKOUc2MmtlQ3poQU1DZUxNb1FwdTh6NWFpQUVYbmw2M2w3WTlCekg2Y2FvN01vbnVjcWVRMVJ0QU13NmlRWS1fbjRaY0UxYjJhdWhmcFJCRnhDQk1EUElIZ202RURPZTBUeEZXXzNoWUdPY1doeDdBNEtXVWQ5VExMTVNiS3RvUnhvSG1sbnlZOWRwLUIwaVk1ZGQ2dw?oc=5",
           "source": "صحيفة الرياضية"
         },
         {
-          "title": "الاتحاد يختبر جاهزية ريوس ومختار - صحيفة الرياضية",
-          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOZ0VDX3J4bnkxSDVUM0tiVUVObXdxMWRnSEJsbTVKZDJ2eFdaNV9QaEtlUlVNOFpNem9ieS1iR2hFLU5GUy04WlRYX0ZubmZkdjZON2NKWE5UZzlqWExDY1M4MzRLNnFsSGI2QTlLRFZ5cEZWMGdiVEtXQmxqX25HbXpqdS1KcWg0OFdXRnJqNDVRVG1TaXh6a3lHaW0zVnZoZU1wWmhhSU10RC1EWWtDZW5GOVhBZF8wem1RaUlxVmNpNWFKNnlGOFo5Qjh3ZTkySTR3bWNnVTVPdWg2Qkk4Z09NbElNbExVWVc4YU42VDRsZzVfVlM0ejI4YXE2VGFoR3E3VXdndnNmTEljNW5uQ1h5ME53UjQ3dDFBcGVpdjJSQVktQjZ4VGprNA?oc=5",
-          "source": "صحيفة الرياضية"
+          "title": "جدول مواعيد مباريات الهلال السعودي في شهر يناير 2027 - الشرق رياضة",
+          "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxObFhfRjZiQjlidVk1bWxXZE5CdVk0aEZFN1lKSVl3ZWxlVy1weW9pOHpGTW9hME56NjNXeHVXVDZEQ0tBWHYtTHNxT0dyMjFqZ1JOX0lKdG5iX0Q2cXh0dm5GS1JqMEFEU3dXVTUtdnFWdG5hSUFmbUtCTHY1YmxPUm14TW1rSFlkMzAwRmJadGJOUFg4ZkdjNGg4Uk53LXc5MVAzSDljVTBHeENyTlV4Y0FQN1lURWRrY3ViXzV2SXB3YVNLSWRWZUZqbXhjc1A0enBjczBTVE13VGhLLU1qSjNpa0ctVG1OWWVrQWF1WVI4VDZWcEZDT1NVXzZWakt4WWNDWGdpZWFpMXZRTlRxdVVWcm1lZHQzOVR2MlJyRlRQMTdFb3Q3UUpMUnF2LVdyRUdlYjhkcDF2TXJNX3Yyd3pYWkQ4NHlGUFNwX29rN1BqOU84ZTlFdWNXSlVqb2JtaHdtelZjX1hzc1dxM1h4Q09VUWxCZzlyZ0w2eVp6RHRPTUZnZ3J4N1BUcVZSQ2JzOHp0S0FFWEdXbWp4RkFqMGM4ejBQZw?oc=5",
+          "source": "الشرق رياضة"
         },
         {
-          "title": "كونترا: النصر والهلال أقرب.. ورونالدو يثير إعجابي - صحيفة الرياضية",
-          "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxOMm5LV08ybkRsVFFBbWtkaVB6SEEtU0ZEQVdKMHB2ZTZzRUp0ZUwycTJHRWtldG5jZWtyNTF4M1NpTUdQNXhPVjhPQjJOTkNzRTlpQ1FpQUZKd1R5cTlCLVpCbUF4NTJfNDlrNHlHQ0VwdGJHc3ZPTXdGT0lvWnU4TjgtMWpueTFodHozM3kycmFDbDBMZkV2ZXZwd2lqNGRHVFlEMTFmcU82NlItS2M0V1BlZUswNmZ0YmdzOWpNcHJHZnJHSUw3a0tZV2kwdUlkNDE5aFFFS1ZXQWlWSzBDZWE0MXBNQUVrbWRJeFNPeUQ3bkVyck1HRVhTakwwTjc0dXR4R0E0WHI4Z05qVmlqSnplOWVNRkVrV1FOXy1MR05YeUVYb3Z4bk9oNHZXMHp2aVNES1hIdWJvZ25lZ1NyejBZdUxHc2FBUEJiYmVGVHI0U3NhbHVZWFVPaTZtbHdBdzByaUNjVjZvQVlHcTBkSDRxT29uWmtQRnBOcGdja0MxY2xDSDhWMElxU3lMTjBV?oc=5",
-          "source": "صحيفة الرياضية"
+          "title": "إجازات كبار «الدوري السعودي»... استشفاء أم مغامرة فنية؟ - الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMitgRBVV95cUxNcVdONkdYdnNrbDl5LVJuSk5jOGNZRlJmZkpQa19nRlg5MkM5S3dHMm0zNnV4V1IxZ2h4TzJhMElfblpPcXFQbi1objFRdmRqUmJxeV81Y05rMndleFNRVi05WVNQU0xVZXhtenNYLXRXOUl1b3MtblZZVkZzM2ZLZGE0OXczTVUycWtmU2V3VTBGb0swV2ZjVHZBdTFDdDB5dTRVQlFfZHVpRnEwMzFPekUxRkdHNXp5YW5wSl90UWQ4bmJHQTlaZ1ZiR0dJblZhNjE1TzVMOER6Q2trb2hINjU0ckI3eHY3RmtJMUdyWWxpQ0xHUUJXdkVHSU9zcG9pbndsd3VjVG1pQkJqZnBjb0JuQWk3N2ExbkNOajlhYVZnRXVzbXRsWlh5V0w2bjRCUmREYWVTM0lSRUFPMkJJSHFUaXRIdVhvRjhSc2VhcGpiUmlGWHczZDlDZjljVWxZMEpBYlB0RTFzUV9OU084b3NiUmRvNVBDNTR2ay1QYU5DYXgyUGJBdXV3Ml9XczhUYV81aE9TWlZOTUl5ZGFHY1BZc0NrdzRTeDc2bERwZ3NUWGRMRWVTNm5DMGpMckl2WEsyQ0hGM2E3N2VnT3JacnNickh4cTZrNC1DRm52WFhkMlRsM1lpN0p1OU9ycTNoU3VIcXltWmNhcm9CbEdray15VlJHaThCcEE5eU80Uks4cFZhbmVVZnBIa0lLV2RpTW5EOTFkdU5YOER6aDVKSHN4aEI4QQ?oc=5",
+          "source": "الشرق الأوسط"
         },
         {
-          "title": "4 أندية أوروبية كبرى تطارد إنزاغي مدرب الهلال السعودي - الجزيرة نت",
-          "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNaFJuR2tNaGlLZ0VGUGtGU2QwQ1JzNXRzajNmRmFrSjZQZHpiVzFIN2xzX2EtcmhsYU9wSkQ1N1BRdDdvRUp3eHR3dW9wM0phdDdvV056YW1XeVM1WV84TW1vbndNVnNiSkZlQVBYUlh2VUhwSFhjVkZfU1FkT2txVVZteG1SbllIeDduMGRHVmFYMmRta3FZVXBDTEdUSWhKckdSb0NVNWJMTWc1UFJuMW1pbjdCMG9wUDh2eTBlRkpSRUxwMDhkRFBuel9leWJ6bHd1Y2Q5VXZ2ZWtoOXgzU3F2NU5CNWhNQ3Bod2VyN3FJbnQ4cFNySmlCanpvVW5xV1h1UGc0V2wzUmJaTFUxbTcxWFBtcjBrTmJBTzlvYWZEb0JpM1BjbjNpU05Eb0F3aVRoaHdHczY2OU10VWdTbk5VdS1JWk9rTE1qcFBRSFdpLW1uQVE?oc=5",
+          "title": "هل يشارك سالم الدوسري في ديربي الهلال والنصر؟ - الشرق رياضة",
+          "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPRnM2emc4dTUyVWNhaER5R3pDRHprSHdNUWpzX2x4cExyNjN6dnFod2ZYMnA1WFVZbDMzVUIxbi1VYWh6cFZMWUk2ckZqZWtCZllEYzYwakhQMnZWRFc4UlY2dkhUTUdraktKQTF2OVpJS2hOSjJMY3duU1VkY09HeXhLUGhha1N2MWlHaHRjYU5ZRndJd2NnTF9kTkhJLXRBZWkxRTBkQTRYX0h2b3pZd21tS1RSUS1SOGs4cVJDUGdJMHZSWmZWbTdxRUJUQjFRekxSX3RTLU56LVF5WWpsdllGMHFsMVlYY21NUW9jcDkyZnZzMU52WFh5Nl9zM1hiSW9EYjBlSVE0TXhoal8yblQ5YXVaSXJicHNoX3RwTlU3ODdKRXZjMTgwd09KZnIyNEItbEpaeU1UUFJwc2dPTjdxYmF2cXJJejVnOFRQc1JoOXRycmJsaXl2bVZSalUtdG5NeUhTQzFyaFJTR1BIY0RERlctbmZ6TTBzcmJ4elVYZ2tqbmxn?oc=5",
+          "source": "الشرق رياضة"
+        },
+        {
+          "title": "الأهلي السعودي في تقرير الاتحاد الآسيوي: موسم مبهر ولقب ثان - jadwallive.com",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wSTJ6Rlo1TnlLYXd5WUtvZ0tEWllkQzFnREd0LXhaa2puU0FwV3RRR0g2Z1NpY2tyWW1OTjBONXdMNUFQMEw5bQ?oc=5",
+          "source": "jadwallive.com"
+        },
+        {
+          "title": "موعد قمة النصر والهلال في الجولة السابعة عشرة من الدوري السعودي - جريدة القدس",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVOWVPR195VzctVjB6eDRwUVJxRUhlZEV6WXFQQjg3UW8zQ3pVMS01d3JNSlcyTEFHdVNxTGJ2WnpUYnFVcm8zRHRFbTVCVUNKcFVmR0xQMnhGeGUwTUZDUWJyaEpraFpITTdVZS1TQUpLRE5CbGc0?oc=5",
+          "source": "جريدة القدس"
+        },
+        {
+          "title": "موعد مباراة النصر ضد الهلال في الدوري السعودي 2026-2027 والقنوات الناقلة - الجزيرة نت",
+          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNMDdkR01HU2xuOGNDbWIyc3RZejkzMG5mN1JVUzg2TTRkSkxpM0ItY3Iwb3BOc29DdjdkaHJBLVJ1TEVxbmZKS3hVZkVCaHd3bEE4d292YUdQNDJ5TTRBZk1DdUtJemdMT0dsWFVHQ0ZRcjh4Y0NiczlvNl9ieVBILWF0aVFtcnJPMVVnOUcyd21ob1Zwa0FkVVNoNC1IRTc5Vml4bG9EbGpwOE9BTkdwZko0bXp2OFQ5Qnl4QjFyRmUwMDlmX1JrNEllM09uUUM2N3cxZ05aWW1PUVk5TGtFei1EQ1VESHoxWGFiZURFUnlTQkJOaVIySENUb2ZNd0F4VUgzeWlTeWctNjN1eU5BUG1iQ3dRNmxnSV80M1hwSGVJb3JkNHl3WjdkbE5Wbl8tNlN6cQ?oc=5",
           "source": "الجزيرة نت"
         },
         {
-          "title": "الرياضة السعودية 2026: دوري روشن وكأس العالم 2034 - jadwallive.com",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0WWowbnZRUEtsQ2QtSUNKVFNBQ3VkVHNGQkFSVzJHc1pkVlotVEc2Ql9fRjdzcnJFS0xqN3JEQ29wVzJyOFlBZA?oc=5",
-          "source": "jadwallive.com"
+          "title": "الرياضية: سيموني إنزاغي يقترب من اللحاق بديربي الهلال والنصر - الشرق رياضة",
+          "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPNHpBRENYS3FwbGZsRzJLMEUta2YyQVJYbjMtSWFqcUFCQXVwR00wM21RblEyQm5uQmotX2JJeXZEZllmUWdmakZkRWNwMWM5VU4tX2RsaF9ucDRvVU1ubkRGNEc4Z21FeU1JeVM5UEd3c3kzZ2s2VEZQc0F2Q084ZHFuX0U4bUpxOGRxd0lvUmQ2SnhfSHBjVEE5U051YzdnUldIb0ptNDRDb2lFak9mTUdwbW84NkdHMlJ3MV8xME8xVTRPYWhkY0xwVFQwZXAyeHJ2aEZwWDdrVl9ybFF6c1hsVGkxSmxwcUZ5X2daZXVhOTVEVDIwWEpPTDFKX21GblFNRk1ZSlhjT2hMbUVuMEpVOHBFc2M1YkZZUWxEOG13cC1YNFNUb1JmSlZCWXBPNEh0N3RlOUlBVklvR2hzOHlsMGVUc3FUQmthbGtSRUY1N2E2bWJEamRNanBRb2c0NUJ0ZGwwM3VwdWhrVm9oREl5Q01uN3A2UlhGMDdXRExIbFcwcjBxRnZLQkFiVFRuLXYyZXhJZ3NmMWJOVlhGc29ucVpEUHlleUR3UGd1bzhFXzQ1bEVWbmE5b3NMc2UyM0lrSG1qWEZ4bkZDUzNreXJzNy1kbzQyOC14cWVOem9NdWUyM3E5RlVZdVdQZG5RaHJMaU9jYmw?oc=5",
+          "source": "الشرق رياضة"
+        },
+        {
+          "title": "رحيل زوجة لاعب القادسية والمنتخب المكسيكي جوليان كينونيس - https://alsaudi.news/",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLeXAzV2V4VkRndEIta21WM0VhaE5TNVB6Tzk5UC1SNHB6akdGa0JjNU11dzRURWpEOW9iakVuSlNoUGlzamVnem9FcWhRWTNpNGc?oc=5",
+          "source": "https://alsaudi.news/"
+        },
+        {
+          "title": "أخطر ربع ساعة في ديربي الهلال والنصر.. ماذا تقول الأرقام؟ - winwin",
+          "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQczRzYTZXTnpzMzdCaFQtbFU5RkNuWm55dlZBajVXUmJCa1BtVFM1WVZrY2VBeFlEWW1RY0FGY3plUWZJWUVqSXU4RTRLc2NsY1N6a2U3akNDZnJZVERjaGRib2p2bnVFenZ2QlJGTFlHdm9LUkNvazFFODhveHFPUE5fXzdVdGpRZnBIaGVSeUNxeW5jQnRUX3NXdU5EVW1iWGU5NnlVV1pNVkIyTE5TUjF5dHRmejN5MHNmWEF5RE9DSGNsVGZLUk1LRUp6N0E1WnByQ1FjYkZwOVJ2ZEZoNUZwcUdpU1FGSktvUnRFNTJFdkFpNzd2dmU3QjBKcEo4bmxYOTlXdm9mRmN2cng2TDdLTnRhLXQ0Znp6SW1XdFNXU2dQUDBLeW4yc00wMGxJMERwbGpuTlhnYlJaanVMVS01cW9ST0cxazRrQkdDLXZwYmRINVVBdGtaS2J0Z1lXVlREZUxMT2lGSUhBaExkdy1Jbjl0d3RUcC1xWUxQa2h2SWVJYURmU0JsZU02RDV1S09NMVQ0XzljTjFtMWZkUmcyTFUxSHpjSXViOGR0ZkRCVFQxZnQweFkxNUZDbllPQUVWd0VPZWxEanAtY0gycnE5VzltMkMzMzg5RW1UZ2RfMWpHbjM4alVCa3pCdkFK?oc=5",
+          "source": "winwin"
+        },
+        {
+          "title": "الدوري السعودي - الاتحاد يكشف مطالب فيسينغ في سوق الانتقالات الشتوية - قناة ومنصة المشهد - أخبار العالم اليوم",
+          "link": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxQSE1GUGFLWS1vMDlYaEE2SXhKMFZwcjktYUZqVC1jSWQyMkZxbkxvSlFiYzFiTTlGUjBtNWhSX0FmOW9oaWt5aGp6SHJXRTFhSDg2alV2V2RkQy1JN3pJWllBTU9oMzBkR0lUWnJlX3BOc3dsYkQtZWRxS2NCdFFTS01qWFBnaEtGTndXYTg4MDM5YUEzU29aTVJHYkxER3ZDNVlCZjBNZnRtOUNRSFYyXzRzSkhqVUF2Q2tacmtDZktzUTY2aXZ1SnZDRlJXblVTOFRUNVdYWl9fTEllSnBkS0lvZ3BKQjNtNjdfRG5UaTNRdFE4aWQzU0xsOGFoVnJNWG1RR1ZMRllJTTRtczhoSG1RZlFEcHA5WFR6cnFySjNmUzVFUk9KUVhTZXdhX3JQRzJtYTJyRl9pcWhydk5qc0xLOWxicUJqRm1vYXVYYzBySUZjTl9YZS1UZUVtOWpERVZ1VVY5aDhYLVdOdHFkNkxpSEx0cGdZdlJhdTdsYnc5SElxYzRqUzhwUnJObHdqQThTamEyRjZ0VVpEdkZjRFJGblRNZVVyeGQ0bjBzUGFvTlpQYjR4Mmxua3Zyd2lhSlJyVGdmSktubkRpelB1b0tERmppU0dMUjIzOHdEd1BOX2NyRXloMC1VNDVTZnpFSDZNQ01lMGdKbDY1ZmloWlV6c2Y4RzhEYlRUMFkxYWo2SUQ3UG9OWVBfQlNGWHltVHVxV0Foc1pTQ01RcXdpUUpOaDRFeUlfVktPVlBMVzVOMlhZUXF1QXlLTTJPdENBdlhN0gHYBEFVX3lxTE0yV1ZrT0p6Q3NVa2FGa1AwMVphTjZPalhpMjBOMVlUeE1KWHd2bHNEZEVCMDlxRENHY19tY1BzLVdlZXItVkNTXzNNbGtFc0c4Z1p5TnlGbHJ4T0wwOFZNVXN0THV4WXRmYnkzRGJvSmdUZ2tOUTl5U3FVZkF0dW4xYWRBV05lWktoa3FFelBIR01JeWh5NjBJMUZCNWJmMUdfcGJ2RW9jQ3NlNlBGQWJDQ0s0SnRxMUxtRk0wTG9XWXhCQ1JJNEMwTVRaSTFfaDNqdUtpVGQwcjVoMHJRYVFFdnVjajhkczY4UkRUb1h5a1ZjZzJldURQMmxqUzM3V3VYa1BPTlZ1TjZGVXc2ZVlCSFYwc0NTbnYzM09wY2Qtem8tZU9pVC05ZUpVQVVCY1RYRG5mN1lDbEh5dzFHNHo1MzVUY2QxRXNCMHF0MEp6aHZzTXk1aDVUWUVXWDItcDF1Q3NubzNGb0E2dVBNb3AxQXVEUThMOEo3SW1jVXJxNDZsX2xlQWhTajhwenRGcFAtV3NqX211ejEteDJIaEltNmtzQnJPZWNNLTFBVmpPSVBfdnh2Z21xd2Yta2RUckpOUFhSaC1QeEpCQkItbVlWcDZYRW9kN2R6aFB4SFdSbC1LSzh1SmdObzZwa1RULXF5akJZVXA0enhRRGhyWmw4bkx4T1RQR1R6NFB6YVctMUZJazMxZFNqU3ZSV3RBbWp5VnhkX1FXZ0RXVVE1TC1HNEtPakZDVXYtS1l5SFlxd1piZWJLTmgxRDg2bm1WTDJLVm4xZkYyVQ?oc=5",
+          "source": "قناة ومنصة المشهد - أخبار العالم اليوم"
+        },
+        {
+          "title": "الدوري السعودي للسيدات: النصر يسعى إلى تعزيز صدارته… ومواجهة مرتقبة بين الاتحاد والهلال - الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMixgVBVV95cUxPX3hZTFlmeHBGYmhRTkFCTUZ1OGFVRENiMGxXUlNEc2JPSlJ0WWMtcm80WWJETk9FU3VpenB3Uy10Szk3SXFNTmRrZDVZZkdrdXh5cGRTa052NDlQZlBFeEFvYzBoaWlWbzlpWnV6aGRLMHl2eFpzTGp4MFdFVWlnRXdONTZpNzRFVVpmekZnSGhMLWR1MmRtV0pQTDNOQWQ1YXdJVXFLNDVHWVRNN3BwSE14NnljYmtCUHpjdnhyYXJkRXg2elg1ZVV6ZFRlcEJuRmd0OGpuOFdtaHpENzFZSE12NGxkMUNKWC1PQy1VbmloZGVoYjV4VkRTa01NTnlsN2ZyQ2daWHNGSzF0Vlp5bVVDTl9nYVlVQkVxNTk0OFV0V082MVdjZktiN3NJWjNlNzhuR1YzS3VhZU9SMGNndng3N2NqTmZYZXJDaEZab3oyYXpTcW9RZ1l2cUlQXzBya19CZnlfdkJFMWh2cFBuUUNYQjlMZDVBcktSN0lMVlRoc0g0V1FJZGhta0stVVJXZkxXUUtlb2VhcTNmYUM5cjdnMTBMZ3VfOWs1QzRXT2VGcnI1eFBUSzdRMi1NT3JraVpxWnMxZjdPdzQ5dW5WQVhqMnVjRUJzcnhPT3Y2TjZ4VE1CR3RYeDBRb3Q0aERxaVpNYndrMFJNV3pmSzFwLXNSdHhQR1NyM1B0NGo3cl9ZT3duQ1RNLUk4UzdKRzZGS0xfUlNHSXItYjNGdGpZZ1dWcllsSmwxQUJkU0tmS1lDUVZ6SU0tU2Z2eHNvbHMxQ0dvMkhWVXRndk8yZXdRbUlCSm9xUjVnSTRES1NxcEJqeFFyUFhrdE1CcFBLOWlKUVhxYVJhQ3dobkUwMkpUUWRMTUg0a0FLYWxrRGtNTG1PZnpJV1NMSFh6RktVR3d4dkpQSV9RTnVGRk9aQl9sNWVhYl92QQ?oc=5",
+          "source": "الشرق الأوسط"
+        },
+        {
+          "title": "الهلال يلحق الدرعية بـ37 نادياً انتصر عليها في «الدوري السعودي» - الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxNNHR6RVlQZG93RXo4dVR3ZmdpTFl1U0ZnNTJGQUY0SVdZOVc1MkxpeXJHQWswYmhPS3dzcm1QOWZHcnJHbi1fRXg2TDRscE9vTV9VNGtTZWxaclZxSUl5TWhDd2MxUVRoU1RFTUtCZmlmUDc4QWlYc1hmOGpRMERrYm15M2puSnl4RnNFVGFEb2NleFlKLUZ3RkRjTURwcDdZZWNYa1NSSlliR0xKWkgzdEpucE5Hd1Q1ZHdRWWkzTnlLT1ByaDlNNzdiUXRYa2VNYVM3RUdwMWZiTmVrc1BzWU5RLXQxQUtVby1wcG9vcGd5TTJtQmxPTkNTbURDdVBKSGYtWlYtd0tGUTlHVlVNYm1UMzNqSnlyOHhEUnBHQk05c2RaR0RVWEgxT2w2bEhKU1E4ZjByQTdMUS02clZMWHNsVmgzN0hPYU5Bb3FJWXpZSWQ2N2FoTzhvU0F2ZkJLamowUXNOZVFyUEh2LWstaVpObFFDWVB1X2RwNTJCSGZMVUF3YmVwTTV1dWstOG9TT2gybmZ1QXFJRm5hcnpNajRCZUZxQWJkYmhkcnRNa3pTWGp5aG5xZ3BOYVZGZTJNSjRzTWZkdnhmRUdhbl9BSGFkazRsbmQwenNnWUtqSmwzQzJ1OGFrVWdaaXBORVMyZmk3bU1idDZQajRFMkdGbVl1OW00blEtRmNISHk0ZThKWUk2eXpSVnZQUkpLOHRXZ2FDMEhHZUdlMU9EblpTRFhnaF93Vm1EMUIySnVPRHZQSDFrYm5rUlhyNEZZWGtOdkJ4MGtHTS1qY3k0N1VYVWZFX3A0NEcwaml5dURaMDlGdEU?oc=5",
+          "source": "الشرق الأوسط"
+        },
+        {
+          "title": "الهلال.. إنزاجي يوجّه بـ «الفيديو».. وعارض يمنع سالم - صحيفة الرياضية",
+          "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxQRmJvbDFkTUY5NnVMRUQxVHBYSFhtUTVSRl9yWXNSV2dSVEViT2Y5elNGZzdKTFJJS3dYUGhndjJzSERaeUw5QTRFbzlRYWdnVWxxNkk4eUhaMEh1ZFlRS2NvUlNzSjdLWHBfREVnTk1nWDYyRktJU2NEUk5EaTU4MFROVGJxSC0wRkxBcFQxTmxFNEI2eFg5ZVM5RUwzZkNwMnpnUzdhYmdHNjNnQjI4eVdybFhERldTMEIzNVZTWWd1eG9EeGQzeTVKU05NbE9LemRYWHBqaEJwYkM0R2U1WjB6dDBWWG5XTWJuWTJxTzdaMjQ3bXBHNUtxRkNGRzhxN2NaeW5TLV9GdWpUR1NwSVk0NXNsMGRBRXBPX1NMSGZJUGVQZmVJRmwtSlgtd2lSeTJJaW8xUGZkZmNmUlplTVJqaVdCZUVaTU82S05ZNldQekF4UWtSbkNYQ21lZU8yNkg5Y1l4d1A4a1hwVGg4V0JKY2czTUZyaGdBSlRPcHZVbzdyTkxwQW5tczZtcG9yeFROMi1qX240eUtW?oc=5",
+          "source": "صحيفة الرياضية"
+        },
+        {
+          "title": "75 ألف يورو لطاقم الحكام الفرنسيين في إدارة مباريات دوري روشن السعودي - الاقتصادية",
+          "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNY0QtaElGSVJGXzNuXzdSY0paVTJjamF4MU9sVWpHM1VaeFlnQXZHc1ZtbnlBOGxjcHA0SkJfSEpKWms5R3NRY3NQNzUxSldxRmNOZDYtTFFZWm85Z0p1SFVTMnNZTmFsVDUtclZEWHlPcTlFeUxiNW1DMUJTUHljQjhyckdWRmFVcVA0cC1LR2Jyd3M3S2ZrcmlqQ3FtNmF2TUwxYW5XTGtab0JjOUNPWDFMOWlxd25fN1pDQk9tb1YzcHhFWk43ZjBRbVhtSDFSWTNZSU5PU0FCbkliSW9lcFBpTjBqdnNyd3hOTURCa0hxU0pPZjRlVVc0WmxUQk1LTUFQWXljLU9XbVdyRGVUNG9TUl8zZmctdmxQVWRwZXVvQ3pFZlIxMFV4OHRyTkpfWkNxejRtQnlhTlBKbXJybXJ2TGQ4WmFfTS1wV1p2aTlfSTZOazUwQ1lZeWd0ZXRqdUdZaDYyM1JmZUVHS3JXY0Z6T3F5akFScTJwalhCLUdYY0c0My1TUVNCVm5TVmsyUk9RZHFpX2Rob1dVX1haS25fVF93YjdjNFFhenFsbndraHdyQUZoU2cxQXBSR1VhaV9lRDZOVWdLN05SM2hXdUx1US02ZjEtRmhabUpieHV4ZUNzRFd5YTc4YzNTcWltT1lmYWlRSWxkZXI0c1l4bXRpWm5rQ0taTEpmQzZ3dkF5TXpqdkMxcDc0c2tUdld4QTMydl8zTU1hUEtENm1pSUQwWTlNOWc4eTJqWXE0anJ4cG15YlVXX0hCRjdFYzg?oc=5",
+          "source": "الاقتصادية"
+        },
+        {
+          "title": "النصر يتسلح بسجل الأول بارك قبل مواجهة الهلال - عكاظ",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00SnJlZ253Y25XX210MkVLZldJd3NiaHBwNDF2UFl1XzdrcFlvVDlzOWwwUWtrOGhEZ3g4T2V5MmkyYmIwYUFmcnQ5elkzaWdBUXfSAVRBVV95cUxOVEVENjUwYXQ1WVZZSGpqXzNZVS05UkFYOEw2SXVfbHJyR3c5bklpeElTdkd5VWNxN0F2NGVDVlhqSFRPWGRGMjAwbG9GZzUwVm5zT1g?oc=5",
+          "source": "عكاظ"
+        },
+        {
+          "title": "الأهلي.. بوسيتش يطوي صفحة «السوبر» وميندي يفحص - صحيفة الرياضية",
+          "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxNeHBNTFU1cmFJZ3JVWEtKNzBfMFVDOWVzb0dVbk1XQldkbTlsenk2bnNRSWZ2WjdjOXh0a3VXSEFndWpVWkhkaHBiYWNBRFIzcjdCYkVpSE5XaUg5SXRvNHZGNTdZQnZEeEVfc3Zfa0VjcVByTVVyVEVRaWo0bHBvS0t5QkpoNVN0dTdheDZyd3gtTXlUWUNyZ09yTzZjM0hwX3Q0R3dhM0Y5OXRUaEtTcklBcVZxTU9vUjV0cFNFOTJmUTZPb2lySmNGcGN0TTlrOXl2MExZWmZuVGVQUkxXYnc0czdITURHSXRyRHJnUVRESWdtR3FXYTNPaVpIYkZVTEpPRF8waGctT2V2YUJSc3VsNjA3SWFTSzdDYnBpY3NwWjFXbHRIcDBMUklCZGZGbVUzRmxlS1J5ZDBfZHM5NkxHM21CaV9kM0VvbVhWWkpIVlFBb2NFS3ByalRCaVNGcTZueUZRMjFrV1UxMElIRm93OE8wWkdCM2Y0VzRhSmE?oc=5",
+          "source": "صحيفة الرياضية"
+        },
+        {
+          "title": "بعد موافقة بوروك.. عرض تركي مرتقب لمهاجم الاتحاد السعودي - winwin",
+          "link": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQQXB0bHZNM2JwalgtcldYSWMxUEFLMElMZU9VYk92RXp4cmQ1aE1VS2NaV0xTeW5PRlZYUUZNLThTcGtSRE1WQ3VGTDBLc25OQk1qT1BCcF9RSWVVX1o0VjlLTnFJYlAyQ1pSYjVwS1QtQzI0dldmWXVlb2ZmV0p0Wkg0dWttNjhLd2lPTm1hSENUSWtYWUxCLXV1Zi1fR3U1dmphd0dCQkhFMWhwT2ZIZEZSV0c5OTg5Qk5kbmNQR19OT1hEbnZlU1RIb0JkMmp1YzUyTmthWXhoS1ZuSm5ITmtjMVE1M3VzNzNfaWQyODRyOVdzLTFQeUI3WUJ3dndKVUJycERXOXVpZjJEYzZJbjlhRW9PVVBwdld3UnQ4eDRwQkk1VU52MWdsRmxVVG1SVXBrZFdXVlVYTHg4Z2N6QnZRZ3lzZGJCWlRlYThQR2RobVA5bGg5VHNPZ3JhcG5oRTUyNlBJR0RQc19jVmJlbFJKVFI0Wm12NUJCMmRjaHdKSG1vNXEwRVRMX194SGdzaUE5ZkNETzB1OXgxcG9ZOGJiRDcxSWk2Ql9xdmFvMDNTeGdiU2lMdFdsODg1SWt0akFCQzBreWdoS3gxR1puWlVYVzhSWXVlNFJhOHR3enV0X1NkMkk0QTl3YmFseXM?oc=5",
+          "source": "winwin"
+        },
+        {
+          "title": "الأهلي والنصر يشعلان عودة الدوري السعودي بكلاسيكو ناري - الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxOUWJSU21lenJObFFnM1Q3NmhPclo1SS04SmdHRG82b2diRm04VnhGTmJrT2docWF0Q0hSTmx5bXlmU0M1RWVTN2c4QklpREJzSVRoTzdCSnZmQU5aQWphc2J1YUlhRTF6XzVfWXllREl6S2pyZEFFQjJpejBZSjlhbXYtNGxfN0JLT0ptcmtDdU14cjdMZmtzdDhRUjB4OGNOQ2ZnWXdMNWhqZU5fV3U2UERqVWVySXk3TFljVnlEWTJ2dWkzZnAxdXZIWFhjaGdINnEyQ2p2RE8zRDVrVWs2bDlpMmM2UUppQm1jOXY2N0oyRHExVno1eXhxaEVoWjlOUXNDSXVTS2Z6d0xZbGp0d2EzZG9PaXFIcG8xa3QwZWRKOWd0S1ZMQTRWbWtHNjNSSy1tNk1qbTBtaTRGTFYxNG4xNjFQUGFwMnZmYjhUbDBneGJqSnlUaTEyc2poM25qV29SellUN1UwQkQ5YVdJZERiajl3TUxVSWR1Vl9GZGRCeUE3TGlWVUxkdk11LXpESGNUUHFwTXpUamJXS2s1QnFyVUh4ZW9Jbk1qdmo3R3BhaGYwVUN4R2lXRFp6MklMNG9hRks1WlhJSUo4N244YmE3Q0c1LU8zaTAyYVJpckNFcF9rb3BfY2I0c2E3ZWZXMFI3bnlEYzZiUzhRaTdYWUR2ZHViQ1NidFAzT01Rb3U5Sm9IbG0xWGlCcHE0cC1sWGd5cDU2S1hlUHRzY1RUSWZ3enhKby1IbXRQWjRCcDA2TFdtNEJuRWo4OGQ2MmMwR1lITFFn?oc=5",
+          "source": "الشرق الأوسط"
+        },
+        {
+          "title": "زميل رونالدينيو السابق.. حارس هداف يقترب من الدوري السعودي - winwin",
+          "link": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxONENoQVlmeFFpVmc3aWtYdm1Dckx2OVdTemZMaXBNQzcyNE0zYk9UZGVLWXdaaG9tbmtIMWl5NnpuWE80eVR0NUNUVEEtamRybWxENXJoQ09Fd1JySDNONk9hRUpINzNHMmVkR1NSNFotYVJLVFNIcm82RXpmWWl4SWxXeXpfVVgyOS15dWNEZVZEQktkY3VzOG43TDIyRHUzWjBkRnV4bENKNG5fbkM1YXdfakZ0cU9CTmwtUjFMMGhxUktqOXFtYThCT3pGOERINl9DMFNsX0ZhTWFGNnlfb1JPNXhnMWZYUDZUUmZKVm5BQVRsV1hGZnRKM3VoTUNxSEs3YmRGU3ZtTXVQdXFLMVR3eFpEZVhUQTJQXzU1eTdsWDd5REJ4cjdEVk9OdWtoNUhicUxYNlFwRVUtSjdOclNYUnBRcTE3NXRrU2xncEtGV0NJLUZENXpXLW80VXdTR1N1Q1I4YW5IeGdwT3JaMWhwYlNuakNLM1JNc1o4V1NCZnl1enV3dEJ0TnQwUjFlT0Noc1BUb21hdGZ3eHlGeDcxa0FYNVlPWnp1OVk4T0F0SmFVUUl0V3VVdk1ZTlM1bEQ5LTRaaXFHN1FVZXlDNDB6aVVVd1haLVJkaUc0Q3hFVE5MeEEyQkNNUDd4dE5iekN3Mm1ST0plUVZHaDBr?oc=5",
+          "source": "winwin"
+        },
+        {
+          "title": "العلا الأكثر إنذارات في الدوري السعودي للسيدات… وصاحب أول طرد - الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMihAVBVV95cUxNNTlCR1cxWHhQenlOX1NJOVFWYjFESlRjQmd3dkZLdDFkOFhwTFpwT3BiRXY2OVhKeHlhYnZQZjlsOTdCUTg0NjU3cTZ2N2htS3FscTIxckNleTVwblVod3JuUDlIVFhqcWUzNjdIOHhuWjh0eFlPUWdfVnFvODBrcjQ3YUNrdG9tVGt4TEFoMHBXOVZJQzFXVkZPUzlNSVZGX3NHMjl6UGlNTHgzcEFhaWZhd1JKa25tTGxvZkg4TDRidklZVjVzeEpxdmpzbjBSNTdhWkJoSmQ3SUhDeHkxZURzOVlDLXU2QXVvdkhtWllLSGZKYkZHaC1YbnA0VzVzc2dfYzZzLUQ4eGJSWEkzN2RoSEJjMGVLRDZNN1hHQmMtZWVYVHdfc1JEZFpyeUZ0b3RNeHhldkIxbEplZkUwR3FkZlBGNUlTZ0ZQckVXeXFrUHpoMFZQb1NjTm9Yblp4Rnl1ZEFVVTRqbW1KcHFPZDlDSC1pallfSVZ5UzNZaGFhXzRDeU91eldBVUEtLXE0Tm9ENXNEN0ZpVkQ1dVI1dGlxRmFROXFYYnFyY0pEdmtTXy16azlfTDBBekNlMVB0cjZmVXNTZUEyMG8xeDlId2xBc2lORmhMU2lMLWJFT3hzSm9EbDVxSWZvWkV6dkNXUVNjZG9QMmhnVHRfLWo0OE83eG0tVFZmVXJiakdxcFpXNmljVmE5ZWlSaV9pbGV0d2tqWmJ4clBWQ05JTXR4U3dZSmx5aUU2by05T3Q0SEFpTWFhVmdNZTc3VjJGemQwYTNWMkw4T1o2dW9WaHRCVEZwLTlrUmFnRU1GZ3lzaWM3TlhGazhIMlpsM0NsbXNrUEZBYQ?oc=5",
+          "source": "الشرق الأوسط"
         }
       ]
     },
@@ -450,78 +435,78 @@
       "title": "رياضة عالمية مهمة",
       "items": [
         {
-          "title": "صحفي: برشلونة يرفض 3 طلبات إعارة وعرضين لضم أليكس بالدي - 懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlWWUweWRYNHpKQXZ2SlN3RmFXYUpSOVpyN0VRNm52RzI4cGo2Y3d0RnNoXzJGSkIySUlCSE5UWTlmS0lRSzZycUZKLTVlS0xndmFZS1hBOA?oc=5",
+          "title": "فان دير سار: خلال ركلات الترجيح في نهائي دوري أبطال أوروبا 2008، لم أفكر إلا في 1996 - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JTVp0QUJ2MGFGY1NTRThYZ1ZGZWZjZ3dvV05oUzF4RlNFWFRaMC1sVmZReXl4LWFkaTZ0R0tFQWEtSFUyVGppcHZvUEJoTmJUM0g5TC1Wcw?oc=5",
           "source": "懂球帝"
         },
         {
-          "title": "إعلام كوري: مانشستر يونايتد قد يعود إلى كوريا الجنوبية بعد 18 عامًا - 懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HT2FuYTJfVHpwd2ltRnRUTG1pZDR1SDQ4NVMybkN4aWVsWFltOTY5bS1WQnZ6TEN3WUdVT053WFNINW5Qeml1ZVBpTl96V3lxY3NCdXFHTQ?oc=5",
+          "title": "دوري أبطال أوروبا: جورجينا تحتفل بجائزة رونالدو بصورة لثلاثيته التاريخية مع يوفنتوس في دوري الأبطال - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50emVZOGJSeUJHRWpKdURsSVhQWlY1NWxIMGNMQkpDcXBoSzZDUXNvQmR0cV9OQ1lya1Rvb1Q0dEZKbGc1RnFFUVp0SDNBX1RLYW1YSEdOTQ?oc=5",
           "source": "懂球帝"
         },
         {
-          "title": "Donnarumma يتصدر قائمة الأخطاء المؤدية لأهداف في الدوري الإنجليزي بـ 5 أخطاء - 懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vb3hjMHpDTzZreDZ3WlIyZzNUVE1oTlNlVXoyRTFZbmR6eXBPbHJrOWtRaVFfcV9oVkxiRjlONkwycE5TSlFTaEtnRDFUcEE?oc=5",
+          "title": "موندو ديبورتيفو: جماهير برشلونة تحتفل ببقاء أليكس بالدي وتطالب بدوري الأبطال وهالاند - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkUV9IS3BzWE1UbVFGOEdvVkJINFZqd3JKTWJLdzZjanJDTGN6elJ2VWRkandFamhVT1VjMWllTk5aNnJyeGdYSjZSVGU5Y1YzV0lYc0tfOA?oc=5",
           "source": "懂球帝"
         },
         {
-          "title": "مباريات اليوم الثلاثاء 29 ديسمبر 2026 والقنوات الناقلة: الوحدة وجدة وإيفرتون ومانشستر سيتي - صحيفة الوئام",
-          "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNQ0FXZUxyVkIxdlFhV3YzZW9OUFdtdTJseFljeDNjem1IdzVzMjJuRFFOWFExTHltOUpyZGNGYkg5WmRMaVhjcVpxV1hVYkllbTZxUlo2RjJScE1KSm1mbHVLbWxlU3luNVh1bmJiNnNQeDhRNHE1SXR3Q1ZlMmtrd253Y3BFWTlid0xYRDU1YkU5TUh1ZldvdXFtX3BNMEIzNGdyRk5tc2JRQ1JxUTBrOGhSbUF0clQyMVNWMEVUanNXM3lOT29yYlVRSTY2VTl3QXpFWkdDUXp2dnRNajViZkNBNXR3a0RPeGRjRmpqVFg0VVZhdHdCelNDWEVUXzBBMlQzMjk0Nm9KSkNNcG9PdWRxSmlrdnF4c01IREFJU09Pck5Xb3V2Snpwc25TYVlUcmJRUFFHWFItUXBDWDlIREFzMFFKQnhLM2E1YjVOWWtadEZiT2RLeFZnMA?oc=5",
-          "source": "صحيفة الوئام"
-        },
-        {
-          "title": "الدوري الإنجليزي الممتاز: تيم شيروود يدعو اللاعبين للنهوض سريعًا بعد الأخطاء لتجنب نقص عددهم - 懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSNVRzSkFxajZvT1lBSkxLOWpKbFBfamxqX18yakFWNDdLeEVkWU5mMjRBaXVvR1liRGZ1c0tndUhSRFRieUp5SUtpRmN2RDVoS1lETWxoZw?oc=5",
+          "title": "غوتزه: كنت في محادثات جدية مع يوفنتوس قبل 10 سنوات لكنني اخترت دورتموند من أجل دوري الأبطال - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aWEpQU3QxcThhcHJzTVhCOGZDajl6bDFVU1dFNUxTd2poRldqTUY1dl9LMUVxVFU5TEFaTld1NF9pZXFFVE5fU1JWeGM1SWRZampvbTdwVQ?oc=5",
           "source": "懂球帝"
         },
         {
-          "title": "نجم مانشستر سيتي أيوب بوعادي لم يُمرَّر منه أي لاعب في 12 مباراة بالدوري الإنجليزي وينال إشادة ماريسكا - 懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPR3hwZlp6X1VqVkxiOFJlZV81T3Frc1oxUV9yaWNNcmZ1bWJaTzBNQ18waHdtTDZVYkxWaWswVDJQeWtMQW1OMHZPOElRdFNaVE93Wl9JZw?oc=5",
+          "title": "الدوري الإسباني: برشلونة يخطط لعودة أونستاين إلى التدريبات مطلع الأسبوع المقبل - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mV3BpUkF0N3VPeGQxZ21xdmJaaUUzRWZDZGttR0VoV2hsQ0pXUVIyNWpKYnI4X0gyWmYzTDJMU0tqS2RqOHNsNTFUZVJSdjc0NHN5aHZxSQ?oc=5",
           "source": "懂球帝"
         },
         {
-          "title": "سكاي سبورت إيطاليا: لاعب إنتر الشاب ألكسندر ستانكوفيتش لن يرحل على سبيل الإعارة في يناير - 懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FVklPblhYTk12dk5JYmUxX3Q2enQxNTVRc3NkYVVkNTZ6bkNmUDRDMWNCY1djS25rcUNJcmpUeDRTazNmSDZPanFydFl6SUE0Q2hfYUJtdw?oc=5",
+          "title": "كأس العالم: البرازيل تواجه بولندا والسويد ودياً في مارس استعداداً لمونديال 2030 - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UUm5zSHZCVnRpSkU3SzFaT2VJWTBVZWluamZUbkYxUnRLOFFLdk9COC1RamRSZVNLY1NpUlRJS3RvcjB6SlpoMlpsamZSemlZbjJiSzFmQQ?oc=5",
           "source": "懂球帝"
         },
         {
-          "title": "مالديني: كنت محظوظًا مع ميلان لكن ليس مع إيطاليا - 懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IODY0N0FUTkhnU3NLdE0zSWc5Z280UXVSN2lfMjJxOEhTQjZqOHFCMGZZS1FHMFN5STVNOGVYTW11bnNaS1lKU0tCdzFlLWt5ekcybjZKQQ?oc=5",
+          "title": "Tornike Shengelia بعد فوزه على ريال مدريد بـ MVP: كنت آخر من رحل عن برشلونة - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91Vkp2VEVEMTJLSkhNaUwyb2ZSdXZ0OHFXWUl6RTdzWlZpLVZNa3VMZjBuRlZzT09TUFAyX2ZzTHgtZHpoRFBfMVY2QTRDR3c?oc=5",
           "source": "懂球帝"
         },
         {
-          "title": "حفل غلوب سوكر 2026 في دبي: رونالدو يُتوج الأعظم ومبابي يتصدر الجوائز - https://alsaudi.news/",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKLVVFVkZrU1o5QWc0TFZVWjFZZ1FzOTRtV2Eza0F2SHBjZmE1X05HY19wMW1rZndKeHVnTE1NVUc0bUlwcjFYSEM4YTdoX2kzMEE?oc=5",
-          "source": "https://alsaudi.news/"
+          "title": "Arsenal يسدد 9 كرات فقط أمام Crystal Palace قبل اختبار Fulham في الدوري الإنجليزي - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZdm9wTzlaTmVSWk0wTEpGWlV0NDhZejZPT2Y3Q2hJUWl2V1RLUmtwQllLQUQ3ckQzYWxqcFA3Rk8xeXcxR201YzZ6M3Y2YTQ?oc=5",
+          "source": "懂球帝"
         },
         {
-          "title": "«أبطال أوروبا»: برشلونة يخطف الصدارة بالفوز على سيتي... وباريس يخطف التعادل من الفيلانز - الشرق الأوسط",
-          "link": "https://news.google.com/rss/articles/CBMiugVBVV95cUxOcHYtdXE5TFV0NFlNaUVPZmdoZjJDcjBTQ1UzM1pqLWlHX2RRem1XSFFxY2ZhTjBfRFdIRHhKODBocy1PWU1DMmRvTTUzT0NFZlZIZFhqY1hiUng2TlRablYyMHRBYmRwQkpLdlEzVlJ0ZElUTGhOekdQTEo4dUNUSEZvNHM1VnhCbGZvT0UyZE1Vc0FwU3RPSnVVV2s4MnhCYWdQSzZjNS1QcHBNMkZZX2R4YmxsaXY3MEZLdUM4RjBRTFNaRFFid1Z5RGt0ZGlTeXU1a182cUNHQ1hpNHFSN2VfUGFDX045WmkxQldrdkgzamx0UEpReUtpdEdfQ2lJWFFvaDJTS3BZUGhTcUdzdzBsWnNaVTAwNHdUN3NPcjZTZWN4MS1zYUNEVWFpNUNqc2Z2SzdwbTlpdEZvOGtKYVZVUDJmUHd4cVBWejA1NHRXc2tOZkRsTVBQeWhacWJKTThBRTllbnJoQnN3ZGhmSzcxV3VtZFY4aGdGbmxhTGtSaWdQc1NVdUdxU084eDRyN1BwQjZIVVNtbGlxQVNxQzJfYmNRZjJNZm0tTXotRWxIMWthdjhGNjBTeVVnakMyZUJvRGxCOHU5eUhPTm5hWGdfODRjQnhMbF83R0hTdFh2UWlLX2xVWkt5dHd2RFI4UEFDWTBaNVRNR1RFVWJjbVBFMW1ra2FydkI2WlJOTHRFTWtSSnBwNVlXN1pFVk01S3NQdGRrcUJMSXNGdk4yeG54X1FUVEhUU3o0WmVDcXJiT1d0dG04Ujc0Vk85RjZmVEFwRkNvS0dONUdDQ3FsbWdQdWstOWxOYl8tZjFMdFJRd01rTUFrM1JWd19uN25odWctaU9LRXNEY01qWWxxQnlTSEtyb1ZIU2EwSEFYTWxKbVBKVVF2TDF2dk1LQ291RnpqVGQ5YUFkUQ?oc=5",
-          "source": "الشرق الأوسط"
+          "title": "الدوري الإسباني: ريال بيتيس يهزم ريال مدريد 2-0 ويتوج بلقب لاLiga FC Futures تحت 12 عامًا - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vVHFrcktBdmNQeXBLZlBBcUJsWUxMa0JBR0dXOTlSMjJNeDVBVjJNMGs4cjJXWVRQeGd6Z2dJQ1lFcVFkRzF5NW9wdWtkSlg4NnB4U0I4UQ?oc=5",
+          "source": "懂球帝"
         },
         {
-          "title": "«دوري أبطال أوروبا»: ريال مدريد وإنتر في قمة الجولة الأولى - الشرق الأوسط",
-          "link": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxOLWJwUTA1cHZHWmFVSVlscHpLekFJdWNLcGd5MDhISmhHRHdNam94Q1NjdHFIU0NKQnR5YXRIVGtqRm1VREZyU3Z4R0tWejVVa0NfTnJtUXVUVWNhZWVpRUVUd3hiUU0tRjdVVDd6LWNjZ21Vd0xQTmlFVmVST2RDU2JqeE5wanF5ZWdqQlE2RVFxMnZVYXRJSEtKOFRIb2lpMVdQeUM4Y3JSVHEtSHpKU1hlQnl2Mm1Pdm1OTXpSdmh0NWdZVXpOZGMzNWszQmpiU3JFcVgteUlBb2o4OUdhS284OW0zUWVSbWtQVmx6V0x1WHJoRWtYT1c0U1dhdEpCM2ktUllVX2N2Y3NwMEI2TVpSREpkU01xR1BmZTR6S1dQYUU4dUwwUGU5TnF4LTk5U2k4TldsLXBNU19Uc2dXRm1fQ1lSb0ZkbW5saU96bmM0bU9fa0stYW0wcE85OVctQWtDOEtMWjZyUjU1emxSeWZDd0cxazNuaGlJNXZEXzVWOFZnYXJ6eVFVWWRsWGNtNkktNmJYdzg0YUZJeWdpY3N2aFYtRkVwUE1mUS1tcTJBQ0xXREE4aDhYUk5HZFFZcTNXTzlEMU1XZ1BwU0tsdFBmY21YWF8wd3F3SVVZSFVzNm1NQXRGUWUtNUpOZW5GaGxlM05EZWxqMzc3ZVRvOVpYMEoxVGlwVENhV0lRMjVySUpCeVlhV1g0d1lldDI0b094Y2lRcWxsQVBZWnBCbWQ1WEVrNEdDc0s4WnZJMGpRNGhHdkpWTFF6SE9tN21D?oc=5",
-          "source": "الشرق الأوسط"
+          "title": "سوتون: مانشستر سيتي بحاجة إلى تغيير حارسه للفوز بالدوري الإنجليزي - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyekZCTko5MTFiYndQcWVuNUN0VklMQXptU2xlTjNwWVRqcmUyZ3RUeWlSTXNKS1N1N0NjMGNPQVNOeTRFdjZrWGRsSDJpNTg2Z2hCQUxRQQ?oc=5",
+          "source": "懂球帝"
         },
         {
-          "title": "مبابي أفضل لاعب في العالم ورونالدو الأعظم.. تتويج عربي في حفل جوائز غلوب سوكر - الجزيرة نت",
-          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPRGRnWnBrMERVczBSVmJVY1VXTVA4cFk2ZDJ6cTVYeWdNUlhzTjVIOEV0eHExZTZGeVp6WlU4UXNQMFlBS09uV2tpTXpGRkJZYzVwSEQxNjV4LTZBRlpydzZEcDFYbXZWRy1RdUlTT20tb1p3SFBVd05qdVNhQnlrY1FURDNMelJNdnhXOHozcEZBVDdvUVFHLVcwQnpDbklyandjci1jNXE2WENVRFFpRXFIUW9RRzdabkFtOXdFaUo5T1ZIQXVWWnczRl91TTR6SWVGV2ZfSVpTcVpmdE4zeVVfZlIwd0Ftck4tTmU5a0lFb1V2R1FXZENfelFXYXhmblV1QWNyOVFHalpVd2E0akRBNTRZZlRjREZzRGRsQm9KOTI1aUlzbk1yejQxMGlhd3NkYjZEVHhDaW9DTlJoWHd3eW4?oc=5",
-          "source": "الجزيرة نت"
+          "title": "Cadena SER: ريال مدريد لا ينوي بيع فينيسيوس جونيور في الميركاتو الشتوي - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zdnh3bTBtSm91UDRMcWtLZlEzSmVleFFfN0l0bHpwUmk2elhMeWdKbHJCcGcyZlBRVTBaTS1hb1NUd3JMTmJrMVFQa25kdW14dEdqUHlSbw?oc=5",
+          "source": "懂球帝"
         },
         {
-          "title": "تصريح مثير من مبابي عن فوز الريال بدوري الأبطال.. ورونالدو يعلق - Kooora",
-          "link": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxNR1NGR29TMEdWNmFfQTRCWkw3WE8tMEhoYWd4T2prZW5xVXVUVTU3amxKN2lvdkphYXdlYTEzYzRmVlVwUzRlS0JkTFRFb042cGk3VmNqcXR6VC1IT3J4Q1ZBdDhUTjJfb0prREVTSklybDgzSFJkU2xGemZMUDRybkdLZGFNZ2xjZzF2ZjdDWHlxMnV2eXpwSWxVU2N3elYyWTlZdEV3ODNlcDZuaHJJZlJlOS0yWmlPYjZfblQtR2FneW1TeXV0Z0p2ZWVON3lCQUNDS1cyNlpqWlRXSzFUcWF5dVVqUjBNOG9zTGlNZnRqbURBMTJBRXE4MGo0dnpCYmZ2bExLZlJwaHNiRno0M1c0Q3VIanJxUlVaRzNKc3JLdHVIN0UyX1YwMnVaNEpuV21mYTdGNW10UHE4XzMxZ3EwRWVPcFVHQS1ITFQtVGdFM2l4SUZzcjJ6SnRPS2JRZnJ3VkhMdEF5MnhPYlEzQmNiODJXVXlpb3U3cTBySG1PSENvZXQ2UkdDUzhXUzVmQWhtSkpwVG1lX2NZeE9vMEVBMVVYYTNzQlZSeDctQUc3bjhPRmxKcGpYckhmTXg2anpJdXVMTDZ6YXliSFN6YjVQV1dSc1RwWDN0Z2MyMWlibGVrQ21vaXA4OEp0WDRIOUU3Z19NNGhQSGllTngtN3Fvck56V2pIZkl0d0lJMk1kbTNray1fbFFwUXJZcEVRYVdUbk9QNlc5RUhNM09Sem11QVZLa2FiSXlxRDRZNm9oRnpEMkJBWjlCTDRjbV9ocXRzaklULWxsVVJReXBEYg?oc=5",
-          "source": "Kooora"
+          "title": "الدوري الإسباني: ريال مدريد يهزم يوفنتوس 3-2 ويتأهل لنهائي لاLiga FC Futures بعد عودتين في النتيجة - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jS2lURVNRTkREa0c3RFRGMGl4b1AxMUdWV21WV2x0RHJPVE9IaHhhSmJlQl9KOEhEQ09EMTJLU09QQW5LS3k2aWhJa282Y2JrTHB1Z0xuNA?oc=5",
+          "source": "懂球帝"
         },
         {
-          "title": "4 سيناريوهات ترسم مستقبل مانشستر سيتي بعد الإدانة - الشرق الأوسط",
-          "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOUnc1NnBxY0JYNWlJZWhLWk1nelhIUWRwRlNFcG5aUV9taVhwVGs3SUM0TE1KaC02LTBOdG5JMnlXNDFDaXdXSWVtLUpMOTkzT3lZOEtZc2x5cmdST1hQZk8tem1FS3NvcGRGZFRBcXRudVJNX3JlQnNFMmRIOXM3VXNSc0hScnBGZkhLc2I3endkSWFaREVlSjQyQlV2ZGczX0ZvNGNvbkF3UHNubHZDYXJ2bEoxQWUzRWpyVFNNZkdLR0lRc042NThDTWJRUzVIcmVkelM4bks2bXc0cGlFOG9jMFMwd3VPdFkxcnNUZ2FKNFV5QjR5UElVSEtLWF9Tbmw0WXRVeWpTMXI5bTdFb0RxelRWMWNhUklGb2lYNFRPMlhnaXRVOFp6djB3TzJzR2Q4ZFJVeTBVeXVsd29DT0FwT18yRDRtVEJZNDBjWEVmS1BZdHZqMWs3MEluZ292V0hnWF9QZG9MZWRlbEN0TjdhSFJXNHdZenFXcjZsS0ZfZnZld28tU2hyaDBZVGlaS3lmb1p3NmI5cTJ1RzNGSlRNV09Xb0puQndMNV80OEo3amFnLVhCTEF6Q0hTc3NyYzJjOXdoLTkyMi1wSHJwRjVJRzZydVlNUWh2ZlBteDl1R2ZMdHpZV0VuUVBVdWVyeTAzMlBYMWlXbWhtRTY5cHZMU04zVDFFcVk1S1NYSUVPVFpQVktYTDdoelNLU191Wlc4M3dPSQ?oc=5",
-          "source": "الشرق الأوسط"
+          "title": "برنابيو يريد استضافة نهائي كأس العالم 2030 لكنه ينقصه 1703 مقاعد - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40NWJPWk52UnBQZ0xBMzdSa05CVm9RRGZMS2JmdU85aWFNWFBhLXprNDJncTBiM042Tk5wNDFja2gyZnVSREhmX0ZDS2c2X2NsM1hPSmp2TQ?oc=5",
+          "source": "懂球帝"
         },
         {
-          "title": "لا جازيتا ديلو سبورت: تقييمات البوكسينغ داي في الدوري الإنجليزي، مانشستر يونايتد 7 ودوناروما 4 فقط - 懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqVXVNWHVwajVyNGpmeV9mQkFGQ1BlZF9nMzJHWDdhdmhjekdqbFhLakVQVlloUzhrWkU0elVKWmRvNFJoNGVfbjFwbnowejdOZjZyWHk1bw?oc=5",
+          "title": "سباق اللقب أم هدية اللقب؟ مانشستر سيتي وأرسنال فازا معاً مرة واحدة فقط في آخر 11 جولة ومع ذلك يبقيان في الصدارة - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMam1nOHRsU0I3b1g2US11UjJBWGFBNzBWQ0w0ckJtazZReTZhV3NPQVhnajlncEk5YTVFd1ZyRFdGa1lOWkxsUmxDeThidkEzMHFTVVcyTQ?oc=5",
+          "source": "懂球帝"
+        },
+        {
+          "title": "الدوري الإنجليزي الممتاز: 73 نقطة لمانشستر سيتي من 38 مباراة في الدوري الإنجليزي عام 2026، الأدنى له منذ 2020 - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YQ1NOWHhFU21UUDNfcEJCdnp6eDhmUnVuS2hGeEtLRzFwb2ttdnQ2U0RTX3lwMV85UE0tMm5PZWtkMGNuTjZqOWduelZISTZrOTdaVUtraw?oc=5",
           "source": "懂球帝"
         }
       ]
